@@ -1,27 +1,25 @@
-# MYSTIC ISLAND: THE FORGOTTEN WORLD — Ancient Village
+# MYSTIC ISLAND: THE FORGOTTEN WORLD - Ancient Village
 
 Game **2D Pixel Art Top-Down Adventure RPG** area **Ancient Village**, dibangun menggunakan **Godot Engine 4.4** dan **GDScript** untuk **Windows PC 64-bit** (`1280 x 720`, renderer ringan `GL Compatibility`).
-
-Repository: https://github.com/prima7p/THE-FORGOTTEN-WORLD.git
 
 ## Cuplikan Layar (Screenshots)
 
 ### Main Menu
 ![Main Menu - MYSTIC ISLAND: Ancient Village](docs/screenshots/main_menu.jpg)
 
-### Gameplay — Alun-Alun & Pasar Tradisional (Agent Sprite Forge 1x Pixel Art)
+### Gameplay - Alun-Alun & Pasar Tradisional (Agent Sprite Forge 1x Pixel Art)
 ![Gameplay - Ancient Village Central Plaza & Market](docs/screenshots/gameplay_ancient_village_forge.png)
 
-### Deretan Bangunan Desa — Cottage, Ironforge Blacksmith & Moonlight Hearth Inn
+### Deretan Bangunan Desa - Cottage, Ironforge Blacksmith & Moonlight Hearth Inn
 ![Ancient Village Buildings Row](docs/screenshots/ancient_village_buildings.png)
 
-### Hutan Kuno — Jembatan Sungai & Monolit Rune
+### Hutan Kuno - Jembatan Sungai & Monolit Rune
 ![Ancient Forest Bridge & Rune Monolith](docs/screenshots/ancient_forest_monolith.png)
 
 ### Sistem Dialog Interaktif & Potret NPC
 ![NPC Dialogue with Elder Aldric](docs/screenshots/npc_dialogue_forge.png)
 
-### Interior — Moonlight Hearth Inn
+### Interior - Moonlight Hearth Inn
 ![Moonlight Hearth Inn Interior](docs/screenshots/inn_interior_forge.png)
 
 ## Fitur Utama
@@ -60,19 +58,19 @@ Repository: https://github.com/prima7p/THE-FORGOTTEN-WORLD.git
 | **Shift** (tahan) | Berlari cepat (*sprint*) dengan efek debu |
 | **Space** | Serangan tebasan pedang (*attack*) |
 | **E** | Bicara NPC, ambil item, masuk/keluar bangunan, periksa papan quest, air mancur, sumur, & monolit |
-| **T** | Ganti Siklus Waktu (Pagi/Siang → Senja → Malam) |
-| **R** | Ganti Cuaca (Cerah → Berangin → Hujan Ringan) |
+| **T** | Ganti Siklus Waktu (Pagi/Siang -> Senja -> Malam) |
+| **R** | Ganti Cuaca (Cerah -> Berangin -> Hujan Ringan) |
 | **H** | Uji animasi *hurt* / terima damage |
 | **I** / **Tab** | Buka / tutup Inventory & pasang perlengkapan |
 | **Q** / **J** | Buka / tutup Quest List (Jurnal 5 Misi) |
 | **ESC** | Buka / tutup Pause Menu (Save / Load JSON) |
 
 ## Daftar 5 Misi Utama
-1. **Welcome to Ancient Village** — Berkenalan dengan warga desa / Papan Pengumuman Quest dan lapor ke Village Elder Aldric.
-2. **Find the Missing Item** — Temukan *Elder's Mystic Amulet* di taman bunga tepi sungai barat daya jembatan.
-3. **Help the Village Merchant** — Kumpulkan 2 *Merchant's Supply Parcel* dan serahkan pada Merchant Bram di Pasar Tradisional.
-4. **Explore the Ancient Forest** — Seberangi jembatan kayu timur menuju *Ancient Forest*, periksa *Monolit Rune Kuno*, dan ambil *Moonlit Forest Herb*.
-5. **Return to the Village Elder** — Laporkan penemuan dari *Ancient Forest* kembali kepada Village Elder Aldric untuk memperoleh *Ancient Rune Blade*.
+1. **Welcome to Ancient Village** - Berkenalan dengan warga desa / Papan Pengumuman Quest dan lapor ke Village Elder Aldric.
+2. **Find the Missing Item** - Temukan *Elder's Mystic Amulet* di taman bunga tepi sungai barat daya jembatan.
+3. **Help the Village Merchant** - Kumpulkan 2 *Merchant's Supply Parcel* dan serahkan pada Merchant Bram di Pasar Tradisional.
+4. **Explore the Ancient Forest** - Seberangi jembatan kayu timur menuju *Ancient Forest*, periksa *Monolit Rune Kuno*, dan ambil *Moonlit Forest Herb*.
+5. **Return to the Village Elder** - Laporkan penemuan dari *Ancient Forest* kembali kepada Village Elder Aldric untuk memperoleh *Ancient Rune Blade*.
 
 ## Struktur Folder
 ```text
