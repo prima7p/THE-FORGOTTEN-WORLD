@@ -21,6 +21,11 @@ func _process(delta: float) -> void:
 			var sp: Sprite2D = $Sprite2D
 			if sp.hframes > 1:
 				sp.frame = (sp.frame + 1) % sp.hframes
+	if has_node("PointLight2D"):
+		var pl: PointLight2D = $PointLight2D
+		var base_e: float = float(pl.get_meta("base_energy", 0.9))
+		var mult: float = float(pl.get_meta("cycle_mult", 1.0))
+		pl.energy = clampf((base_e + sin(pulse_t) * 0.12) * mult, 0.0, 2.2)
 	if has_node("Glow"):
 		var glow: Sprite2D = $Glow
 		var wave := sin(pulse_t) * 0.08

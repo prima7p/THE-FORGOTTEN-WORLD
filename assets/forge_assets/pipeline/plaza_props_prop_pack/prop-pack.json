@@ -1,0 +1,641 @@
+{
+  "schema": "generate2dmap.prop_pack.v2",
+  "tool": {
+    "name": "extract_prop_pack",
+    "version": "1.1.3"
+  },
+  "input": "../plaza_props_snapped_1x/sheet.png",
+  "source_size": [
+    389,
+    99
+  ],
+  "source_sha256": "a7f76b43258d125aee7bdc334081e27947735b070f353d0d964c4b352d28ed72",
+  "source_mode": "RGBA",
+  "layout_mode": "explicit_boxes",
+  "boxes_file": "../plaza_props_snapped_1x/boxes.json",
+  "labels_file": null,
+  "background_mode": "native_alpha",
+  "rows": null,
+  "cols": null,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "despill_radius": 0,
+  "despill": {
+    "mode": "off",
+    "applied": "off",
+    "radius": 0,
+    "margin": 12,
+    "changed_px": 0
+  },
+  "hygiene": {
+    "mode": "none",
+    "floor": 4,
+    "solid_min": 32,
+    "attach_radius": 2,
+    "connectivity": 8,
+    "floor_px": 0,
+    "detached_px": 0,
+    "detached_components": 0,
+    "max_removed_alpha": 0
+  },
+  "alpha_floor": 0,
+  "alpha_floor_pixels_removed": 0,
+  "trim_border": 0,
+  "edge_clean_depth": 0,
+  "component_mode": "all",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "geometry": {
+    "connectivity": 8,
+    "alpha_geometry_threshold": 16,
+    "anchor_mode": "stance",
+    "support_band_fraction": 0.25,
+    "anchor_rounding": "whole pixels, half-up",
+    "grid_rounding": null,
+    "keep_canvas": false,
+    "world_scale": null
+  },
+  "accepted": [
+    {
+      "index": 0,
+      "label": "fountain",
+      "display_name": "fountain",
+      "status": "accepted",
+      "image": "fountain/prop.png",
+      "sha256": "c0db9d78664cd549193da8cc8d8cfc14c8b59b968441c03197c2ca1f4d74c0ea",
+      "output_size": [
+        60,
+        59
+      ],
+      "grid": null,
+      "cell_box": [
+        3,
+        3,
+        65,
+        64
+      ],
+      "source_box": [
+        3,
+        3,
+        65,
+        64
+      ],
+      "source_rect": [
+        4,
+        4,
+        64,
+        63
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        30,
+        59
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        61,
+        60
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        61,
+        60
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 2193,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 55,
+        "depth": 27.5,
+        "offset": [
+          -0.5,
+          -13.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 1,
+      "label": "quest-board",
+      "display_name": "quest_board",
+      "status": "accepted",
+      "image": "quest-board/prop.png",
+      "sha256": "b6544056220646e35ac2a771c04cf0822770bdce7ee400ada65def8b28c6a001",
+      "output_size": [
+        47,
+        54
+      ],
+      "grid": null,
+      "cell_box": [
+        67,
+        3,
+        116,
+        59
+      ],
+      "source_box": [
+        67,
+        3,
+        116,
+        59
+      ],
+      "source_rect": [
+        68,
+        4,
+        115,
+        58
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        24,
+        54
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        48,
+        55
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        48,
+        55
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 1508,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 9,
+        "depth": 4.5,
+        "offset": [
+          -15.5,
+          -2.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 2,
+      "label": "market-stall-red",
+      "display_name": "market_stall_red",
+      "status": "accepted",
+      "image": "market-stall-red/prop.png",
+      "sha256": "033c64fdec4758cec36363c4b8478f3c025c9a899289565dbe5ad7c8369b735b",
+      "output_size": [
+        67,
+        66
+      ],
+      "grid": null,
+      "cell_box": [
+        118,
+        3,
+        187,
+        71
+      ],
+      "source_box": [
+        118,
+        3,
+        187,
+        71
+      ],
+      "source_rect": [
+        119,
+        4,
+        186,
+        70
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        34,
+        66
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        68,
+        67
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        68,
+        67
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 3092,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 57,
+        "depth": 28.5,
+        "offset": [
+          1.5,
+          -14.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 3,
+      "label": "market-stall-blue",
+      "display_name": "market_stall_blue",
+      "status": "accepted",
+      "image": "market-stall-blue/prop.png",
+      "sha256": "bf682aaef224195f5ed5f38ca2780e09c08526f47ef7a0e44b54772cf923fa70",
+      "output_size": [
+        66,
+        67
+      ],
+      "grid": null,
+      "cell_box": [
+        189,
+        3,
+        257,
+        72
+      ],
+      "source_box": [
+        189,
+        3,
+        257,
+        72
+      ],
+      "source_rect": [
+        190,
+        4,
+        256,
+        71
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        33,
+        67
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        67,
+        68
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        67,
+        68
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 3024,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 47,
+        "depth": 23.5,
+        "offset": [
+          -6.5,
+          -11.75
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 4,
+      "label": "village-entrance",
+      "display_name": "village_entrance",
+      "status": "accepted",
+      "image": "village-entrance/prop.png",
+      "sha256": "1fd64393bd9ff92ff80bd1224c408a429357673f95c9eeaa5046397c228323cc",
+      "output_size": [
+        93,
+        91
+      ],
+      "grid": null,
+      "cell_box": [
+        259,
+        3,
+        354,
+        96
+      ],
+      "source_box": [
+        259,
+        3,
+        354,
+        96
+      ],
+      "source_rect": [
+        260,
+        4,
+        353,
+        95
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        47,
+        91
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        94,
+        92
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        94,
+        92
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 4062,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 21,
+        "depth": 10.5,
+        "offset": [
+          -32.5,
+          -5.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 5,
+      "label": "monolith",
+      "display_name": "monolith",
+      "status": "accepted",
+      "image": "monolith/prop.png",
+      "sha256": "82544ff12dafe19be68f39ff4d4fbf5e38f548850a7ac9ab5397c7b89dc45337",
+      "output_size": [
+        28,
+        52
+      ],
+      "grid": null,
+      "cell_box": [
+        356,
+        3,
+        386,
+        57
+      ],
+      "source_box": [
+        356,
+        3,
+        386,
+        57
+      ],
+      "source_rect": [
+        357,
+        4,
+        385,
+        56
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        14,
+        52
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        29,
+        53
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        29,
+        53
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 1056,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 26,
+        "depth": 13,
+        "offset": [
+          0,
+          -6.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": [],
+  "warnings": [],
+  "qa": {
+    "status": "pass",
+    "method": "native alpha, not keyed; alpha hygiene none; 8-connected components (all); checks measured on the published pixels",
+    "notProven": [
+      "that each label names the art in its cell or box",
+      "that a prop is complete: clipping is detected only where art meets the cell edge",
+      "keyed-edge quality beyond the edge fringe count",
+      "that anchors and suggested footprints match gameplay contact (both are measured from alpha)",
+      "runtime placement, collision or occlusion"
+    ],
+    "checks": [
+      {
+        "id": "accepted",
+        "status": "pass",
+        "value": 6,
+        "threshold": ">= 1"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": [],
+        "threshold": 0
+      },
+      {
+        "id": "dropped_area",
+        "status": "pass",
+        "value": {},
+        "threshold": 0.01
+      },
+      {
+        "id": "strategy_aspect",
+        "status": "skipped",
+        "value": null,
+        "threshold": 1.6
+      },
+      {
+        "id": "edge_fringe",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.02
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../plaza_props_snapped_1x/sheet.png",
+        "sha256": "a7f76b43258d125aee7bdc334081e27947735b070f353d0d964c4b352d28ed72",
+        "bytes": 27718
+      },
+      {
+        "path": "../plaza_props_snapped_1x/boxes.json",
+        "sha256": "1bc0c8bf9fb790a22bb04be5037000f526fde4abb0b01a29633b4590feb00e49",
+        "bytes": 891
+      }
+    ],
+    "outputs": [
+      {
+        "path": "fountain/prop.png",
+        "sha256": "c0db9d78664cd549193da8cc8d8cfc14c8b59b968441c03197c2ca1f4d74c0ea",
+        "bytes": 4110
+      },
+      {
+        "path": "quest-board/prop.png",
+        "sha256": "b6544056220646e35ac2a771c04cf0822770bdce7ee400ada65def8b28c6a001",
+        "bytes": 2405
+      },
+      {
+        "path": "market-stall-red/prop.png",
+        "sha256": "033c64fdec4758cec36363c4b8478f3c025c9a899289565dbe5ad7c8369b735b",
+        "bytes": 5054
+      },
+      {
+        "path": "market-stall-blue/prop.png",
+        "sha256": "bf682aaef224195f5ed5f38ca2780e09c08526f47ef7a0e44b54772cf923fa70",
+        "bytes": 4251
+      },
+      {
+        "path": "village-entrance/prop.png",
+        "sha256": "1fd64393bd9ff92ff80bd1224c408a429357673f95c9eeaa5046397c228323cc",
+        "bytes": 7808
+      },
+      {
+        "path": "monolith/prop.png",
+        "sha256": "82544ff12dafe19be68f39ff4d4fbf5e38f548850a7ac9ab5397c7b89dc45337",
+        "bytes": 1983
+      }
+    ],
+    "tool": {
+      "name": "extract_prop_pack",
+      "version": "1.1.3"
+    }
+  }
+}

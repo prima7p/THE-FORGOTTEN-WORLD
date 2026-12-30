@@ -6,6 +6,7 @@ extends CanvasLayer
 @onready var gold_label: Label = $HUDRoot/TopLeftPanel/VBox/MetaRow/GoldLabel
 @onready var stats_badge: Label = $HUDRoot/TopLeftPanel/VBox/MetaRow/StatsBadge
 @onready var area_label: Label = $HUDRoot/TopLeftPanel/VBox/AreaLabel
+@onready var env_label: Label = $HUDRoot/TopLeftPanel/VBox/EnvLabel
 
 @onready var quest_tracker_panel: PanelContainer = $HUDRoot/TopRightQuestTracker
 @onready var tracker_list_label: Label = $HUDRoot/TopRightQuestTracker/VBox/TrackerBody
@@ -17,6 +18,8 @@ extends CanvasLayer
 @onready var btn_quests: Button = $HUDRoot/QuickBar/BtnQuests
 @onready var btn_save_quick: Button = $HUDRoot/QuickBar/BtnQuickSave
 @onready var btn_pause: Button = $HUDRoot/QuickBar/BtnPause
+@onready var btn_time: Button = $HUDRoot/QuickBar/BtnTime
+@onready var btn_weather: Button = $HUDRoot/QuickBar/BtnWeather
 
 @onready var toast_box: VBoxContainer = $HUDRoot/ToastContainer
 @onready var fade_rect: ColorRect = $HUDRoot/TransitionFade
@@ -45,6 +48,8 @@ func _ready() -> void:
 		SaveManager.save_game()
 	)
 	btn_pause.pressed.connect(toggle_pause_menu)
+	btn_time.pressed.connect(_on_time_btn_pressed)
+	btn_weather.pressed.connect(_on_weather_btn_pressed)
 
 	dialogue_panel.closed.connect(_sync_blocking_state)
 	dialogue_panel.shop_requested.connect(func(sid: String, stitle: String):
@@ -81,12 +86,36 @@ func _style_hud() -> void:
 	UIThemeHelper.style_button(btn_quests, Color(0.92, 0.78, 0.38))
 	UIThemeHelper.style_button(btn_save_quick, Color(0.48, 0.86, 0.62))
 	UIThemeHelper.style_button(btn_pause, Color(0.75, 0.72, 0.82))
+	UIThemeHelper.style_button(btn_time, Color(0.95, 0.78, 0.36))
+	UIThemeHelper.style_button(btn_weather, Color(0.48, 0.82, 0.96))
+
+
+func _on_time_btn_pressed() -> void:
+	var wc := get_tree().get_first_node_in_group("world_controller")
+	if wc != null and wc.has_method("cycle_time_preset"):
+		wc.call("cycle_time_preset")
+
+
+func _on_weather_btn_pressed() -> void:
+	var wc := get_tree().get_first_node_in_group("world_controller")
+	if wc != null and wc.has_method("cycle_weather"):
+		wc.call("cycle_weather")
+
+
+func _on_env_status_changed(time_str: String, weather_str: String) -> void:
+	if env_label != null:
+		env_label.text = "%s  •  Cuaca: %s" % [time_str, weather_str]
 
 
 func _connect_player_signals() -> void:
 	var pl := get_tree().get_first_node_in_group("player")
 	if pl != null and pl.has_signal("interactable_changed"):
 		pl.connect("interactable_changed", _on_player_interactable_changed)
+	var wc := get_tree().get_first_node_in_group("world_controller")
+	if wc != null and wc.has_signal("environment_status_changed"):
+		wc.connect("environment_status_changed", _on_env_status_changed)
+		if wc.has_method("get_time_label") and wc.has_method("get_weather_label"):
+			_on_env_status_changed(str(wc.call("get_time_label")), str(wc.call("get_weather_label")))
 
 
 func _on_player_interactable_changed(prompt_str: String) -> void:
@@ -235,12 +264,15 @@ func _refresh_quest_tracker() -> void:
 
 
 func _spawn_toast(message: String, color: Color) -> void:
+	while toast_box.get_child_count() >= 3:
+		toast_box.get_child(0).queue_free()
 	var card := PanelContainer.new()
-	card.add_theme_stylebox_override("panel", UIThemeHelper.make_panel_style(Color(0.07, 0.09, 0.14, 0.92), color, 1, 7))
+	card.add_theme_stylebox_override("panel", UIThemeHelper.make_panel_style(Color(0.2, 0.14, 0.09, 0.94), color, 1, 7))
 	var lbl := Label.new()
 	lbl.text = message
+	lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	lbl.add_theme_color_override("font_color", color)
-	lbl.add_theme_font_size_override("font_size", 13)
+	lbl.add_theme_font_size_override("font_size", 12)
 	card.add_child(lbl)
 	toast_box.add_child(card)
 

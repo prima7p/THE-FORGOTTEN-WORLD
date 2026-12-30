@@ -1,0 +1,48 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/animated_prop.gd" id="1_ap"]
+[ext_resource type="Texture2D" path="res://assets/forge_assets/props/fountain_anim_1x.png" id="2_tex"]
+[ext_resource type="Script" path="res://scripts/systems/world_interactable.gd" id="3_int"]
+[ext_resource type="Texture2D" path="res://assets/sprites/light_glow.png" id="4_glow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fnt"]
+size = Vector2(50, 22)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_inter"]
+radius = 30.0
+
+[node name="VillageFountain" type="StaticBody2D"]
+y_sort_enabled = true
+collision_layer = 1
+collision_mask = 0
+script = ExtResource("1_ap")
+sheet_texture = ExtResource("2_tex")
+frame_count = 3
+fps = 6.5
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -28)
+
+[node name="WaterLight" type="PointLight2D" parent="." groups=["village_lights"]]
+position = Vector2(0, -20)
+color = Color(0.45, 0.88, 1, 1)
+energy = 0.45
+texture = ExtResource("4_glow")
+texture_scale = 1.6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -9)
+shape = SubResource("RectangleShape2D_fnt")
+
+[node name="InteractArea" type="Area2D" parent="."]
+position = Vector2(0, -8)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("3_int")
+kind = "well"
+prompt_label_text = "[E] Periksa Air Mancur Desa"
+title_text = "Air Mancur Alun-Alun Ancient Village"
+message_text = "Air sebening kristal memancar tiada henti di pusat desa. Percikan airnya memancarkan kesejukan dan aura penyembuhan bagi para petualang Mystic Island."
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea"]
+shape = SubResource("CircleShape2D_inter")

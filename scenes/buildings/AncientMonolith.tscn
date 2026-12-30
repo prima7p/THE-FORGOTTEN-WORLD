@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3]
 
-[ext_resource type="Texture2D" path="res://assets/sprites/prop_rune_monolith.png" id="1_tex"]
+[ext_resource type="Texture2D" path="res://assets/forge_assets/props/monolith_1x.png" id="1_tex"]
 [ext_resource type="Script" path="res://scripts/systems/world_interactable.gd" id="2_inter"]
 [ext_resource type="Texture2D" path="res://assets/sprites/light_glow.png" id="3_glow"]
 
@@ -21,8 +21,15 @@ position = Vector2(0, -22)
 scale = Vector2(1.1, 1.1)
 texture = ExtResource("3_glow")
 
+[node name="PointLight2D" type="PointLight2D" parent="." groups=["village_lights"]]
+position = Vector2(0, -22)
+color = Color(0.35, 0.95, 1, 1)
+energy = 1.0
+texture = ExtResource("3_glow")
+texture_scale = 2.4
+
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(0, -21)
+position = Vector2(0, -25)
 texture = ExtResource("1_tex")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]

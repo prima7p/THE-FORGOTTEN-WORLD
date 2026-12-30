@@ -1,0 +1,542 @@
+{
+  "schema": "generate2dmap.prop_snap.v1",
+  "tool": {
+    "name": "snap_prop_sheet",
+    "version": "1.1.3"
+  },
+  "source": {
+    "path": "../buildings_raw_01/generated.png",
+    "sha256": "0cc77326da96988916288329a4c7931933032fcc8c97e09c2db9ddb2981ff88d",
+    "bytes": 1353050,
+    "size": [
+      1248,
+      832
+    ]
+  },
+  "grid": {
+    "rows": 2,
+    "cols": 3,
+    "rounding": "nearest"
+  },
+  "inset": 6,
+  "colors": 64,
+  "key": "magenta",
+  "period": 3.0,
+  "period_for": {
+    "well": 5.0,
+    "oak-tree": 4.0,
+    "ancient-tree": 4.0
+  },
+  "items": [
+    {
+      "label": "cottage",
+      "display_name": "cottage",
+      "cell": 0,
+      "cell_box": [
+        0,
+        0,
+        416,
+        416
+      ],
+      "read_box": [
+        6,
+        6,
+        410,
+        410
+      ],
+      "period_given": 3.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        89,
+        109
+      ],
+      "colours": 61,
+      "edge_touch": false,
+      "block_px": [
+        3.06,
+        3.01
+      ],
+      "period": [
+        3.06,
+        3.01
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9971,
+      "fixes": {
+        "key_tinted": 13,
+        "islands": 0,
+        "holes": 1
+      },
+      "image": {
+        "path": "cottage.png",
+        "sha256": "8cc699e15dc64248e32df76866a55cad38630a4552f8a575c3622481756c3067",
+        "bytes": 8775
+      },
+      "sheet_box": [
+        3,
+        3,
+        94,
+        114
+      ]
+    },
+    {
+      "label": "inn",
+      "display_name": "inn",
+      "cell": 1,
+      "cell_box": [
+        416,
+        0,
+        832,
+        416
+      ],
+      "read_box": [
+        422,
+        6,
+        826,
+        410
+      ],
+      "period_given": 3.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        120,
+        118
+      ],
+      "colours": 61,
+      "edge_touch": false,
+      "block_px": [
+        2.945,
+        3.045
+      ],
+      "period": [
+        2.945,
+        3.045
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.999,
+      "fixes": {
+        "key_tinted": 6,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "inn.png",
+        "sha256": "3c4316fbf5edc15cc17ebf8dfdebe1f270f96e432b897811db65ff4c17df2ae9",
+        "bytes": 12012
+      },
+      "sheet_box": [
+        96,
+        3,
+        218,
+        123
+      ]
+    },
+    {
+      "label": "blacksmith",
+      "display_name": "blacksmith",
+      "cell": 2,
+      "cell_box": [
+        832,
+        0,
+        1248,
+        416
+      ],
+      "read_box": [
+        838,
+        6,
+        1242,
+        410
+      ],
+      "period_given": 3.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        119,
+        105
+      ],
+      "colours": 63,
+      "edge_touch": false,
+      "block_px": [
+        3.01,
+        3.0
+      ],
+      "period": [
+        3.01,
+        3.0
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9995,
+      "fixes": {
+        "key_tinted": 1,
+        "islands": 0,
+        "holes": 1
+      },
+      "image": {
+        "path": "blacksmith.png",
+        "sha256": "7e8982eeb19425bed91c04bd9a8b82c21318761c2c535474347628e00e0329ac",
+        "bytes": 10506
+      },
+      "sheet_box": [
+        220,
+        3,
+        341,
+        110
+      ]
+    },
+    {
+      "label": "well",
+      "display_name": "well",
+      "cell": 3,
+      "cell_box": [
+        0,
+        416,
+        416,
+        832
+      ],
+      "read_box": [
+        6,
+        422,
+        410,
+        826
+      ],
+      "period_given": 5.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        50,
+        63
+      ],
+      "colours": 53,
+      "edge_touch": false,
+      "block_px": [
+        5.0,
+        5.125
+      ],
+      "period": [
+        5.0,
+        5.125
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.8762,
+      "fixes": {
+        "key_tinted": 18,
+        "islands": 0,
+        "holes": 1
+      },
+      "image": {
+        "path": "well.png",
+        "sha256": "41a0460e0ab642be79ca8fdc4066b4484f5b02dc178b6353b695d802baa884f2",
+        "bytes": 3800
+      },
+      "sheet_box": [
+        343,
+        3,
+        395,
+        68
+      ]
+    },
+    {
+      "label": "oak-tree",
+      "display_name": "oak_tree",
+      "cell": 4,
+      "cell_box": [
+        416,
+        416,
+        832,
+        832
+      ],
+      "read_box": [
+        422,
+        422,
+        826,
+        826
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        82,
+        91
+      ],
+      "colours": 62,
+      "edge_touch": false,
+      "block_px": [
+        4.005,
+        4.0
+      ],
+      "period": [
+        4.005,
+        4.0
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9649,
+      "fixes": {
+        "key_tinted": 5,
+        "islands": 0,
+        "holes": 3
+      },
+      "image": {
+        "path": "oak-tree.png",
+        "sha256": "4fcd8209b79990e3d0b63d6525a7f968d29a1487318ea4ec8a7b6abf4e8bf7ff",
+        "bytes": 7023
+      },
+      "sheet_box": [
+        397,
+        3,
+        481,
+        96
+      ]
+    },
+    {
+      "label": "ancient-tree",
+      "display_name": "ancient_tree",
+      "cell": 5,
+      "cell_box": [
+        832,
+        416,
+        1248,
+        832
+      ],
+      "read_box": [
+        838,
+        422,
+        1242,
+        826
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        87,
+        95
+      ],
+      "colours": 53,
+      "edge_touch": false,
+      "block_px": [
+        3.88,
+        3.905
+      ],
+      "period": [
+        3.88,
+        3.905
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9636,
+      "fixes": {
+        "key_tinted": 19,
+        "islands": 1,
+        "holes": 3
+      },
+      "image": {
+        "path": "ancient-tree.png",
+        "sha256": "ffc99fbf71d99cb8ab28f8fc823ae7c77c6bdda9bacda9c3c977e4a6f9f7cafb",
+        "bytes": 6691
+      },
+      "sheet_box": [
+        483,
+        3,
+        572,
+        100
+      ]
+    }
+  ],
+  "sheet": {
+    "path": "sheet.png",
+    "sha256": "f3a1831d097efa80efdd9fb65302edce586ba02120b1509513be36b2cf9bc97b",
+    "bytes": 55718
+  },
+  "boxes": {
+    "path": "boxes.json",
+    "sha256": "f0211f1a4c8256fcfe3a3f3ebed6681dbc7ee18f891088a246a439ea48b24b17",
+    "bytes": 771
+  },
+  "contact": {
+    "path": "contact-x4.png",
+    "sha256": "3fd870c0c452d58e6675f9539748b7ac650b066ec29a65aeb2d2261a091db067",
+    "bytes": 94878
+  },
+  "engine": {
+    "sampling": "nearest",
+    "pixelArt": true,
+    "note": "draw the props with nearest sampling at whole-number zoom; make the prop pack with extract_prop_pack.py --input sheet.png --boxes-file boxes.json --component-mode all --min-component-area 1 --component-padding 0"
+  },
+  "warnings": [
+    "block_size: inn, well, oak-tree"
+  ],
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "snap_prop_sheet v1 (shared forge_pixelgrid): the sheet cut into rounded grid cells, each read inside an inset on the flat key colour; snap_picture (the cell's block size from the FFT of its edge profiles and a comb, or the finest strong autocorrelation period, or a given period; every block one colour; OKLab closest-pair merging down to --colors); drop_key_tinted, remove_islands (smaller than 3 px) and fill_single_holes; cropped to the prop's pixels; nearest previews only for review",
+    "notProven": [
+      "That each prop reads as the object asked for at game size: look at contact-x4.png.",
+      "That a prop has the size planned for it: its size is the number of blocks the model drew, not a number the prompt asked for; put the props beside the hero (pixel_look.py lineup) before they are placed.",
+      "That a cell holds one prop and nothing of its neighbours: a prop cut by the cell edge or a neighbour's part inside the cell is only flagged by edge_touch.",
+      "That a prop keeps the proportions of its picture: one pixel a block, so blocks that are not square give a flatter or narrower prop (block_shape)."
+    ],
+    "checks": [
+      {
+        "id": "snapped",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "failing": [],
+        "note": "every labelled cell that holds a figure was read on a grid"
+      },
+      {
+        "id": "empty_cells",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "failing": [],
+        "note": "labelled cells with no figure on the key colour: skip them with -"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "failing": [],
+        "note": "a figure touches the edge of its read area: it may be cut off, or a neighbour reaches into the cell; regenerate with more margin"
+      },
+      {
+        "id": "block_size",
+        "status": "warn",
+        "value": {
+          "cottage": 0.134,
+          "inn": 0.151,
+          "blacksmith": 0.137,
+          "well": 0.475,
+          "oak-tree": 0.154,
+          "ancient-tree": 0.124
+        },
+        "threshold": 0.15,
+        "failing": [
+          "inn",
+          "well",
+          "oak-tree"
+        ],
+        "median": [
+          3.47,
+          3.475
+        ],
+        "note": "props drawn in one picture share one block size: a prop whose block width or height is more than this share off the sheet's median was most likely read on another grid; look at it and give --period-for LABEL=PX (needs three props or more)"
+      },
+      {
+        "id": "finder",
+        "status": "skipped",
+        "value": [],
+        "threshold": null,
+        "note": "props whose grid came from the autocorrelation (the FFT found no clear peak): look at these first"
+      },
+      {
+        "id": "purity",
+        "status": "skipped",
+        "value": {
+          "cottage": 0.9971,
+          "inn": 0.999,
+          "blacksmith": 0.9995,
+          "well": 0.8762,
+          "oak-tree": 0.9649,
+          "ancient-tree": 0.9636
+        },
+        "threshold": null,
+        "note": "the share of a block's pixels that have the block's colour; a low one is a hint, not a verdict"
+      },
+      {
+        "id": "block_shape",
+        "status": "skipped",
+        "value": {},
+        "threshold": 0.04,
+        "note": "width / height of the blocks, where they are not square: one pixel a block, so the prop is that much flatter (above 1) or narrower (below 1) than its picture"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../buildings_raw_01/generated.png",
+        "sha256": "0cc77326da96988916288329a4c7931933032fcc8c97e09c2db9ddb2981ff88d",
+        "bytes": 1353050
+      }
+    ],
+    "outputs": [
+      {
+        "path": "cottage.png",
+        "sha256": "8cc699e15dc64248e32df76866a55cad38630a4552f8a575c3622481756c3067",
+        "bytes": 8775
+      },
+      {
+        "path": "inn.png",
+        "sha256": "3c4316fbf5edc15cc17ebf8dfdebe1f270f96e432b897811db65ff4c17df2ae9",
+        "bytes": 12012
+      },
+      {
+        "path": "blacksmith.png",
+        "sha256": "7e8982eeb19425bed91c04bd9a8b82c21318761c2c535474347628e00e0329ac",
+        "bytes": 10506
+      },
+      {
+        "path": "well.png",
+        "sha256": "41a0460e0ab642be79ca8fdc4066b4484f5b02dc178b6353b695d802baa884f2",
+        "bytes": 3800
+      },
+      {
+        "path": "oak-tree.png",
+        "sha256": "4fcd8209b79990e3d0b63d6525a7f968d29a1487318ea4ec8a7b6abf4e8bf7ff",
+        "bytes": 7023
+      },
+      {
+        "path": "ancient-tree.png",
+        "sha256": "ffc99fbf71d99cb8ab28f8fc823ae7c77c6bdda9bacda9c3c977e4a6f9f7cafb",
+        "bytes": 6691
+      },
+      {
+        "path": "sheet.png",
+        "sha256": "f3a1831d097efa80efdd9fb65302edce586ba02120b1509513be36b2cf9bc97b",
+        "bytes": 55718
+      },
+      {
+        "path": "boxes.json",
+        "sha256": "f0211f1a4c8256fcfe3a3f3ebed6681dbc7ee18f891088a246a439ea48b24b17",
+        "bytes": 771
+      },
+      {
+        "path": "contact-x4.png",
+        "sha256": "3fd870c0c452d58e6675f9539748b7ac650b066ec29a65aeb2d2261a091db067",
+        "bytes": 94878
+      }
+    ],
+    "tool": {
+      "name": "snap_prop_sheet",
+      "version": "1.1.3"
+    }
+  }
+}

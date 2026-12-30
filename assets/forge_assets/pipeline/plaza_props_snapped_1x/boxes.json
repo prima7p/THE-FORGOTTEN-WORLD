@@ -1,0 +1,63 @@
+{
+  "schema": "forge-crop-boxes/v1",
+  "items": [
+    {
+      "id": "fountain",
+      "box": [
+        3,
+        3,
+        65,
+        64
+      ]
+    },
+    {
+      "id": "quest-board",
+      "box": [
+        67,
+        3,
+        116,
+        59
+      ],
+      "display_name": "quest_board"
+    },
+    {
+      "id": "market-stall-red",
+      "box": [
+        118,
+        3,
+        187,
+        71
+      ],
+      "display_name": "market_stall_red"
+    },
+    {
+      "id": "market-stall-blue",
+      "box": [
+        189,
+        3,
+        257,
+        72
+      ],
+      "display_name": "market_stall_blue"
+    },
+    {
+      "id": "village-entrance",
+      "box": [
+        259,
+        3,
+        354,
+        96
+      ],
+      "display_name": "village_entrance"
+    },
+    {
+      "id": "monolith",
+      "box": [
+        356,
+        3,
+        386,
+        57
+      ]
+    }
+  ]
+}

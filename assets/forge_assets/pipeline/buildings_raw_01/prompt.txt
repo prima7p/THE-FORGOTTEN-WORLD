@@ -1,0 +1,15 @@
+Detailed 2D pixel art top-down 3/4 RPG prop sprite sheet in the style of Sea of Stars, Eastward, and Stardew Valley, matching warm cozy fantasy indie RPG pixel art with clean dark warm-brown outlines, vibrant harmonious colors, crisp pixel clusters, and soft directional daylight from top-left.
+
+Arrange exactly 6 isolated objects in a clean 2 rows by 3 columns grid with generous empty space between every object and from all image borders (nothing touches any edge or neighboring object). Solid flat bright magenta (#FF00FF) background everywhere with NO floor ground, NO grass patches, NO text, NO labels, NO grid lines, and NO cast drop shadows on the magenta background.
+
+Row 1 (3 medieval fantasy village buildings, front-facing 3/4 top-down RPG view):
+- Top-left: Cozy Medieval Village Cottage with cream plaster and dark oak timber-frame walls, steep terracotta red tiled roof, small stone chimney, arched wooden door, and warm lit window with flower box.
+- Top-center: Two-story Medieval Village Inn / Tavern with stone base, half-timbered upper floor, slate-blue shingled roof, warm amber glowing windows, wooden entrance porch, and hanging wooden mug sign.
+- Top-right: Village Blacksmith Forge workshop with stone walls, timber beams, dark red-brown roof, attached outdoor stone chimney hearth glowing with warm orange fire embers, small iron anvil and wooden weapon rack beside the entrance.
+
+Row 2 (3 village landmark and tree props, 3/4 top-down RPG view):
+- Bottom-left: Ancient Stone Village Well with round mossy grey cobblestone wall, wooden posts supporting a pitched shingle roof, hanging rope and wooden bucket, and clear blue water inside.
+- Bottom-center: Lush Fantasy Oak Tree with sturdy textured brown bark trunk, exposed roots, and full layered emerald-green pixel leaf canopy with warm sunlit highlights.
+- Bottom-right: Mystic Ancient Spirit Tree with thick mossy twisted trunk and lush deep teal-emerald canopy dotted with small glowing cyan spirit blossoms and subtle golden runes on the bark.
+
+Crisp 16-bit / 32-bit pixel art pixels, uniform texel density across all 6 sprites, zero anti-aliasing halo against the flat #FF00FF magenta background. Size 1536x1024 landscape.

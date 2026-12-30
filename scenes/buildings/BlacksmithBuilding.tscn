@@ -1,15 +1,15 @@
 [gd_scene load_steps=7 format=3]
 
 [ext_resource type="Script" path="res://scripts/systems/building_prop.gd" id="1_bprop"]
-[ext_resource type="Texture2D" path="res://assets/sprites/building_blacksmith.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://assets/forge_assets/buildings/blacksmith_1x.png" id="2_tex"]
 [ext_resource type="Script" path="res://scripts/systems/world_interactable.gd" id="3_inter"]
 [ext_resource type="Texture2D" path="res://assets/sprites/light_glow.png" id="4_glow"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bs"]
-size = Vector2(88, 42)
+size = Vector2(104, 42)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_door"]
-size = Vector2(22, 18)
+size = Vector2(36, 18)
 
 [node name="BlacksmithBuilding" type="StaticBody2D"]
 y_sort_enabled = true
@@ -21,13 +21,13 @@ door_enabled = true
 door_prompt = "[E] Masuk Toko Senjata Ironforge"
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(0, -38)
+position = Vector2(0, -50)
 texture = ExtResource("2_tex")
 
 [node name="ForgeGlow" type="Sprite2D" parent="."]
-modulate = Color(1, 0.54, 0.22, 0.55)
-position = Vector2(30, -20)
-scale = Vector2(0.95, 0.95)
+modulate = Color(1, 0.54, 0.22, 0.58)
+position = Vector2(-46, -24)
+scale = Vector2(1.05, 1.05)
 texture = ExtResource("4_glow")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
@@ -35,7 +35,7 @@ position = Vector2(0, -21)
 shape = SubResource("RectangleShape2D_bs")
 
 [node name="DoorArea" type="Area2D" parent="."]
-position = Vector2(-11, 5)
+position = Vector2(-10, 5)
 collision_layer = 4
 collision_mask = 0
 script = ExtResource("3_inter")

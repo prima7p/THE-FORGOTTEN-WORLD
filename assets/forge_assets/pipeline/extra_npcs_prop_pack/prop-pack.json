@@ -1,0 +1,641 @@
+{
+  "schema": "generate2dmap.prop_pack.v2",
+  "tool": {
+    "name": "extract_prop_pack",
+    "version": "1.1.3"
+  },
+  "input": "../extra_npcs_snapped_1x/sheet.png",
+  "source_size": [
+    159,
+    52
+  ],
+  "source_sha256": "43cd016eede38350c6d34592c72be526d0a3793984c3b13ff5d9fae36821e75a",
+  "source_mode": "RGBA",
+  "layout_mode": "explicit_boxes",
+  "boxes_file": "../extra_npcs_snapped_1x/boxes.json",
+  "labels_file": null,
+  "background_mode": "native_alpha",
+  "rows": null,
+  "cols": null,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "despill_radius": 0,
+  "despill": {
+    "mode": "off",
+    "applied": "off",
+    "radius": 0,
+    "margin": 12,
+    "changed_px": 0
+  },
+  "hygiene": {
+    "mode": "none",
+    "floor": 4,
+    "solid_min": 32,
+    "attach_radius": 2,
+    "connectivity": 8,
+    "floor_px": 0,
+    "detached_px": 0,
+    "detached_components": 0,
+    "max_removed_alpha": 0
+  },
+  "alpha_floor": 0,
+  "alpha_floor_pixels_removed": 0,
+  "trim_border": 0,
+  "edge_clean_depth": 0,
+  "component_mode": "all",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "geometry": {
+    "connectivity": 8,
+    "alpha_geometry_threshold": 16,
+    "anchor_mode": "stance",
+    "support_band_fraction": 0.25,
+    "anchor_rounding": "whole pixels, half-up",
+    "grid_rounding": null,
+    "keep_canvas": false,
+    "world_scale": null
+  },
+  "accepted": [
+    {
+      "index": 0,
+      "label": "guard",
+      "display_name": "guard",
+      "status": "accepted",
+      "image": "guard/prop.png",
+      "sha256": "8c14e1b552663097591216bb4a905cfeb3f363084d654ae81d77bd6447d8d89e",
+      "output_size": [
+        25,
+        32
+      ],
+      "grid": null,
+      "cell_box": [
+        3,
+        3,
+        30,
+        37
+      ],
+      "source_box": [
+        3,
+        3,
+        30,
+        37
+      ],
+      "source_rect": [
+        4,
+        4,
+        29,
+        36
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        12,
+        32
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        26,
+        33
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        26,
+        33
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 467,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 5,
+        "depth": 2.5,
+        "offset": [
+          1.5,
+          -1.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 1,
+      "label": "villager-toma",
+      "display_name": "villager_toma",
+      "status": "accepted",
+      "image": "villager-toma/prop.png",
+      "sha256": "815727e6397711ab2db51b81a41ab9a25ef048b138b94850a10ad2ecda4c4318",
+      "output_size": [
+        17,
+        31
+      ],
+      "grid": null,
+      "cell_box": [
+        32,
+        3,
+        51,
+        36
+      ],
+      "source_box": [
+        32,
+        3,
+        51,
+        36
+      ],
+      "source_rect": [
+        33,
+        4,
+        50,
+        35
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        8,
+        31
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        18,
+        32
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        18,
+        32
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 361,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 5,
+        "depth": 2.5,
+        "offset": [
+          2.5,
+          -1.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 2,
+      "label": "scout-kael",
+      "display_name": "scout_kael",
+      "status": "accepted",
+      "image": "scout-kael/prop.png",
+      "sha256": "22616bb40e65cd1361715aa3cb0798eecec68a29932cc1a7d2a955975b57e5a9",
+      "output_size": [
+        18,
+        30
+      ],
+      "grid": null,
+      "cell_box": [
+        53,
+        3,
+        73,
+        35
+      ],
+      "source_box": [
+        53,
+        3,
+        73,
+        35
+      ],
+      "source_rect": [
+        54,
+        4,
+        72,
+        34
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        9,
+        30
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        19,
+        31
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        19,
+        31
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 393,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 18,
+        "depth": 9,
+        "offset": [
+          0,
+          -4.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 3,
+      "label": "street-lamp",
+      "display_name": "street_lamp",
+      "status": "accepted",
+      "image": "street-lamp/prop.png",
+      "sha256": "38a0a15db51813e8384ebf27d8cdca412991e838829f7fac8570499462f92424",
+      "output_size": [
+        18,
+        44
+      ],
+      "grid": null,
+      "cell_box": [
+        75,
+        3,
+        95,
+        49
+      ],
+      "source_box": [
+        75,
+        3,
+        95,
+        49
+      ],
+      "source_rect": [
+        76,
+        4,
+        94,
+        48
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        4,
+        44
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        19,
+        45
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        19,
+        45
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 303,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 5,
+        "depth": 2.5,
+        "offset": [
+          -0.5,
+          -1.25
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 4,
+      "label": "torch-stand",
+      "display_name": "torch_stand",
+      "status": "accepted",
+      "image": "torch-stand/prop.png",
+      "sha256": "be34a48f86be566298b09468b8ace48193036dba5b2cea88e163b495d06361fa",
+      "output_size": [
+        14,
+        32
+      ],
+      "grid": null,
+      "cell_box": [
+        97,
+        3,
+        113,
+        37
+      ],
+      "source_box": [
+        97,
+        3,
+        113,
+        37
+      ],
+      "source_rect": [
+        98,
+        4,
+        112,
+        36
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        7,
+        32
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        15,
+        33
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        15,
+        33
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 265,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 2,
+        "depth": 1,
+        "offset": [
+          0,
+          -0.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    },
+    {
+      "index": 5,
+      "label": "wooden-bench",
+      "display_name": "wooden_bench",
+      "status": "accepted",
+      "image": "wooden-bench/prop.png",
+      "sha256": "2bca61e3e706e2f7988e60854fd6c590251b42c48086ea78a773d1d2eea8ddcd",
+      "output_size": [
+        39,
+        29
+      ],
+      "grid": null,
+      "cell_box": [
+        115,
+        3,
+        156,
+        34
+      ],
+      "source_box": [
+        115,
+        3,
+        156,
+        34
+      ],
+      "source_rect": [
+        116,
+        4,
+        155,
+        33
+      ],
+      "trim_offset": [
+        1,
+        1
+      ],
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchor_px": [
+        20,
+        29
+      ],
+      "anchor_source": "measured",
+      "component_mode": "all",
+      "component_count": 1,
+      "min_component_area": 1,
+      "trim_applied": 0,
+      "crop_bbox": [
+        1,
+        1,
+        40,
+        30
+      ],
+      "padded_crop_bbox": [
+        1,
+        1,
+        40,
+        30
+      ],
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "kept_area": 714,
+      "dropped_components": 0,
+      "dropped_area": 0,
+      "edge_touch": false,
+      "footprint": {
+        "shape": "ellipse",
+        "width": 2,
+        "depth": 1,
+        "offset": [
+          -17,
+          -0.5
+        ],
+        "rotate": 0,
+        "basis": "prop_px",
+        "suggested": true,
+        "method": "columns at least half covered in the bottom 25% of alpha > 16; depth = width x 0.5; front edge on the ground line"
+      }
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": [],
+  "warnings": [],
+  "qa": {
+    "status": "pass",
+    "method": "native alpha, not keyed; alpha hygiene none; 8-connected components (all); checks measured on the published pixels",
+    "notProven": [
+      "that each label names the art in its cell or box",
+      "that a prop is complete: clipping is detected only where art meets the cell edge",
+      "keyed-edge quality beyond the edge fringe count",
+      "that anchors and suggested footprints match gameplay contact (both are measured from alpha)",
+      "runtime placement, collision or occlusion"
+    ],
+    "checks": [
+      {
+        "id": "accepted",
+        "status": "pass",
+        "value": 6,
+        "threshold": ">= 1"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": [],
+        "threshold": 0
+      },
+      {
+        "id": "dropped_area",
+        "status": "pass",
+        "value": {},
+        "threshold": 0.01
+      },
+      {
+        "id": "strategy_aspect",
+        "status": "skipped",
+        "value": null,
+        "threshold": 1.6
+      },
+      {
+        "id": "edge_fringe",
+        "status": "skipped",
+        "value": null,
+        "threshold": 0.02
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../extra_npcs_snapped_1x/sheet.png",
+        "sha256": "43cd016eede38350c6d34592c72be526d0a3793984c3b13ff5d9fae36821e75a",
+        "bytes": 6601
+      },
+      {
+        "path": "../extra_npcs_snapped_1x/boxes.json",
+        "sha256": "1694fa1817b4043ca17609510fbd4bebdf325df4c97ea0a662c08af68408bb6b",
+        "bytes": 894
+      }
+    ],
+    "outputs": [
+      {
+        "path": "guard/prop.png",
+        "sha256": "8c14e1b552663097591216bb4a905cfeb3f363084d654ae81d77bd6447d8d89e",
+        "bytes": 1517
+      },
+      {
+        "path": "villager-toma/prop.png",
+        "sha256": "815727e6397711ab2db51b81a41ab9a25ef048b138b94850a10ad2ecda4c4318",
+        "bytes": 1087
+      },
+      {
+        "path": "scout-kael/prop.png",
+        "sha256": "22616bb40e65cd1361715aa3cb0798eecec68a29932cc1a7d2a955975b57e5a9",
+        "bytes": 1050
+      },
+      {
+        "path": "street-lamp/prop.png",
+        "sha256": "38a0a15db51813e8384ebf27d8cdca412991e838829f7fac8570499462f92424",
+        "bytes": 979
+      },
+      {
+        "path": "torch-stand/prop.png",
+        "sha256": "be34a48f86be566298b09468b8ace48193036dba5b2cea88e163b495d06361fa",
+        "bytes": 809
+      },
+      {
+        "path": "wooden-bench/prop.png",
+        "sha256": "2bca61e3e706e2f7988e60854fd6c590251b42c48086ea78a773d1d2eea8ddcd",
+        "bytes": 1086
+      }
+    ],
+    "tool": {
+      "name": "extract_prop_pack",
+      "version": "1.1.3"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "provider": "google",
+  "kind": "image",
+  "route": "antigravity-cli",
+  "requestedModel": "agy-image_gen",
+  "options": {
+    "tool": "image_gen"
+  },
+  "promptSha256": "2753daf6714cf8cf78c7dd930418735561f335a80eadeed8a1f05b9e0f3344d2",
+  "fingerprint": "28433540d4d585cf3a4eec9d4cba97a98c2fab46d36b47250acef18f07fa188e",
+  "estimate": {
+    "usd": 0.0,
+    "currency": "USD",
+    "pricesVersion": "2026-12-27",
+    "items": [],
+    "basis": "subscription quota call: no per-call USD price; counted by call caps"
+  },
+  "consent": {
+    "provider": "google",
+    "model": "agy-image_gen",
+    "calls": 1,
+    "estimateUsd": 0.0,
+    "route": "antigravity-cli",
+    "quota": true,
+    "account": "the user's own Antigravity sign-in",
+    "note": "uses the subscription quota of that sign-in, never API credit"
+  },
+  "artSource": "host_image",
+  "execution": "execute",
+  "status": "done",
+  "receipt": {
+    "startedAt": "2026-12-30T10:54:37.600Z",
+    "submittedAt": "2026-12-30T10:54:37.607Z",
+    "completedAt": "2026-12-30T10:55:59.063Z",
+    "wallMs": 81463,
+    "providerMs": 81261,
+    "attempt": 1,
+    "purpose": "route_media image",
+    "toolVersion": "cli_media/1.1.3",
+    "outcomeCode": "ok"
+  },
+  "ledger": {
+    "projectDir": "../../../..",
+    "reservationId": "16d58c6ba8b54cb4802f847496afdfdb",
+    "status": "done"
+  },
+  "cliRun": {
+    "tool": "agy",
+    "runId": "69ea203638a6408dbe0189fc8988f8ce",
+    "cwd": "assets/forge_assets/pipeline/.buildings_raw_01.forge-cli-69ea203638a6-695fd221",
+    "startedAt": "2026-12-30T10:54:37.600Z",
+    "version": "1.4.12",
+    "versionText": "1.4.12",
+    "recipe": "agy-stream-image/1",
+    "home": "AGY_HOME",
+    "verifiedBefore": false,
+    "conversationId": "966a1036-1e59-4c47-8bec-bcd27180390d",
+    "conversations": [
+      "6f638650-c21f-4536-90ce-6935521e7794"
+    ],
+    "sourceRel": "brain/966a1036-1e59-4c47-8bec-bcd27180390d/village_buildings_trees_sheet_front34_1798628143572.jpg"
+  },
+  "adoption": {
+    "method": "native-run-folder",
+    "source": "AGY_HOME/brain/966a1036-1e59-4c47-8bec-bcd27180390d/village_buildings_trees_sheet_front34_1798628143572.jpg",
+    "sourceSha256": "5e2b38b8d918895a511d268902d8c04271e93bd3a3d176be11017d803354b800",
+    "sourceMtime": "2026-12-30T10:55:43Z",
+    "freshAfter": "2026-12-30T10:54:37.612Z",
+    "checks": [
+      "inside AGY_HOME/brain/<conversation>/ or the run folder",
+      "no symlink or junction",
+      "regular file of a sane size",
+      "newer than the run",
+      "magic bytes",
+      "decodes",
+      "named in the agent's answer, else the newest image of the run",
+      "not a reference image",
+      "PNG (converted when agy saved another format)",
+      "exclusive copy with matching sha256"
+    ],
+    "finalAnswerNamesFile": true,
+    "locatedBy": "answer",
+    "converted": {
+      "from": "JPEG",
+      "to": "PNG",
+      "sourceBytes": 723940,
+      "sourceSize": [
+        1248,
+        832
+      ]
+    }
+  },
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "0cc77326da96988916288329a4c7931933032fcc8c97e09c2db9ddb2981ff88d",
+    "bytes": 1353050,
+    "format": "PNG",
+    "size": [
+      1248,
+      832
+    ]
+  }
+}

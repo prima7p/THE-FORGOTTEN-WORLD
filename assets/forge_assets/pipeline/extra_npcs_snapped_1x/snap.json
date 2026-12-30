@@ -1,0 +1,547 @@
+{
+  "schema": "generate2dmap.prop_snap.v1",
+  "tool": {
+    "name": "snap_prop_sheet",
+    "version": "1.1.3"
+  },
+  "source": {
+    "path": "../extra_npcs_props_raw_01/generated.png",
+    "sha256": "a29d097dae4610e4de587d61924655f06f5c81fc61eb447ce8cc1b3da2754151",
+    "bytes": 939679,
+    "size": [
+      1248,
+      832
+    ]
+  },
+  "grid": {
+    "rows": 2,
+    "cols": 3,
+    "rounding": "nearest"
+  },
+  "inset": 6,
+  "colors": 48,
+  "key": "magenta",
+  "period": 10.0,
+  "period_for": {
+    "street-lamp": 8.0,
+    "torch-stand": 9.0,
+    "wooden-bench": 7.0
+  },
+  "items": [
+    {
+      "label": "guard",
+      "display_name": "guard",
+      "cell": 0,
+      "cell_box": [
+        0,
+        0,
+        416,
+        416
+      ],
+      "read_box": [
+        6,
+        6,
+        410,
+        410
+      ],
+      "period_given": 10.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        25,
+        32
+      ],
+      "colours": 47,
+      "edge_touch": false,
+      "block_px": [
+        8.32,
+        10.438
+      ],
+      "period": [
+        10.0,
+        10.0
+      ],
+      "finder": "given",
+      "method": "walk",
+      "purity": 0.7665,
+      "fixes": {
+        "key_tinted": 1,
+        "islands": 0,
+        "holes": 1
+      },
+      "image": {
+        "path": "guard.png",
+        "sha256": "8c14e1b552663097591216bb4a905cfeb3f363084d654ae81d77bd6447d8d89e",
+        "bytes": 1517
+      },
+      "sheet_box": [
+        3,
+        3,
+        30,
+        37
+      ]
+    },
+    {
+      "label": "villager-toma",
+      "display_name": "villager_toma",
+      "cell": 1,
+      "cell_box": [
+        416,
+        0,
+        832,
+        416
+      ],
+      "read_box": [
+        422,
+        6,
+        826,
+        410
+      ],
+      "period_given": 10.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        17,
+        31
+      ],
+      "colours": 34,
+      "edge_touch": false,
+      "block_px": [
+        8.588,
+        9.742
+      ],
+      "period": [
+        10.0,
+        10.0
+      ],
+      "finder": "given",
+      "method": "walk",
+      "purity": 0.7949,
+      "fixes": {
+        "key_tinted": 7,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "villager-toma.png",
+        "sha256": "815727e6397711ab2db51b81a41ab9a25ef048b138b94850a10ad2ecda4c4318",
+        "bytes": 1087
+      },
+      "sheet_box": [
+        32,
+        3,
+        51,
+        36
+      ]
+    },
+    {
+      "label": "scout-kael",
+      "display_name": "scout_kael",
+      "cell": 2,
+      "cell_box": [
+        832,
+        0,
+        1248,
+        416
+      ],
+      "read_box": [
+        838,
+        6,
+        1242,
+        410
+      ],
+      "period_given": 10.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        18,
+        30
+      ],
+      "colours": 26,
+      "edge_touch": false,
+      "block_px": [
+        9.333,
+        9.833
+      ],
+      "period": [
+        10.0,
+        10.0
+      ],
+      "finder": "given",
+      "method": "walk",
+      "purity": 0.8472,
+      "fixes": {
+        "key_tinted": 1,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "scout-kael.png",
+        "sha256": "22616bb40e65cd1361715aa3cb0798eecec68a29932cc1a7d2a955975b57e5a9",
+        "bytes": 1050
+      },
+      "sheet_box": [
+        53,
+        3,
+        73,
+        35
+      ]
+    },
+    {
+      "label": "street-lamp",
+      "display_name": "street_lamp",
+      "cell": 3,
+      "cell_box": [
+        0,
+        416,
+        416,
+        832
+      ],
+      "read_box": [
+        6,
+        422,
+        410,
+        826
+      ],
+      "period_given": 8.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        18,
+        44
+      ],
+      "colours": 30,
+      "edge_touch": false,
+      "block_px": [
+        8.333,
+        7.636
+      ],
+      "period": [
+        8.0,
+        8.0
+      ],
+      "finder": "given",
+      "method": "walk",
+      "purity": 0.7859,
+      "fixes": {
+        "key_tinted": 5,
+        "islands": 0,
+        "holes": 1
+      },
+      "image": {
+        "path": "street-lamp.png",
+        "sha256": "38a0a15db51813e8384ebf27d8cdca412991e838829f7fac8570499462f92424",
+        "bytes": 979
+      },
+      "sheet_box": [
+        75,
+        3,
+        95,
+        49
+      ]
+    },
+    {
+      "label": "torch-stand",
+      "display_name": "torch_stand",
+      "cell": 4,
+      "cell_box": [
+        416,
+        416,
+        832,
+        832
+      ],
+      "read_box": [
+        422,
+        422,
+        826,
+        826
+      ],
+      "period_given": 9.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        14,
+        32
+      ],
+      "colours": 31,
+      "edge_touch": false,
+      "block_px": [
+        9.143,
+        8.485
+      ],
+      "period": [
+        9.0,
+        9.0
+      ],
+      "finder": "given",
+      "method": "walk",
+      "purity": 0.8297,
+      "fixes": {
+        "key_tinted": 10,
+        "islands": 2,
+        "holes": 1
+      },
+      "image": {
+        "path": "torch-stand.png",
+        "sha256": "be34a48f86be566298b09468b8ace48193036dba5b2cea88e163b495d06361fa",
+        "bytes": 809
+      },
+      "sheet_box": [
+        97,
+        3,
+        113,
+        37
+      ]
+    },
+    {
+      "label": "wooden-bench",
+      "display_name": "wooden_bench",
+      "cell": 5,
+      "cell_box": [
+        832,
+        416,
+        1248,
+        832
+      ],
+      "read_box": [
+        838,
+        422,
+        1242,
+        826
+      ],
+      "period_given": 7.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        39,
+        29
+      ],
+      "colours": 28,
+      "edge_touch": false,
+      "block_px": [
+        7.21,
+        7.155
+      ],
+      "period": [
+        7.21,
+        7.155
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.8187,
+      "fixes": {
+        "key_tinted": 0,
+        "islands": 0,
+        "holes": 2
+      },
+      "image": {
+        "path": "wooden-bench.png",
+        "sha256": "2bca61e3e706e2f7988e60854fd6c590251b42c48086ea78a773d1d2eea8ddcd",
+        "bytes": 1086
+      },
+      "sheet_box": [
+        115,
+        3,
+        156,
+        34
+      ]
+    }
+  ],
+  "sheet": {
+    "path": "sheet.png",
+    "sha256": "43cd016eede38350c6d34592c72be526d0a3793984c3b13ff5d9fae36821e75a",
+    "bytes": 6601
+  },
+  "boxes": {
+    "path": "boxes.json",
+    "sha256": "1694fa1817b4043ca17609510fbd4bebdf325df4c97ea0a662c08af68408bb6b",
+    "bytes": 894
+  },
+  "contact": {
+    "path": "contact-x4.png",
+    "sha256": "716e028c1e629c0c8ade2dbd027361a7ed28f07c43a1e76b8896a67d52c75aab",
+    "bytes": 15813
+  },
+  "engine": {
+    "sampling": "nearest",
+    "pixelArt": true,
+    "note": "draw the props with nearest sampling at whole-number zoom; make the prop pack with extract_prop_pack.py --input sheet.png --boxes-file boxes.json --component-mode all --min-component-area 1 --component-padding 0"
+  },
+  "warnings": [
+    "block_size: street-lamp, wooden-bench"
+  ],
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "snap_prop_sheet v1 (shared forge_pixelgrid): the sheet cut into rounded grid cells, each read inside an inset on the flat key colour; snap_picture (the cell's block size from the FFT of its edge profiles and a comb, or the finest strong autocorrelation period, or a given period; every block one colour; OKLab closest-pair merging down to --colors); drop_key_tinted, remove_islands (smaller than 3 px) and fill_single_holes; cropped to the prop's pixels; nearest previews only for review",
+    "notProven": [
+      "That each prop reads as the object asked for at game size: look at contact-x4.png.",
+      "That a prop has the size planned for it: its size is the number of blocks the model drew, not a number the prompt asked for; put the props beside the hero (pixel_look.py lineup) before they are placed.",
+      "That a cell holds one prop and nothing of its neighbours: a prop cut by the cell edge or a neighbour's part inside the cell is only flagged by edge_touch.",
+      "That a prop keeps the proportions of its picture: one pixel a block, so blocks that are not square give a flatter or narrower prop (block_shape)."
+    ],
+    "checks": [
+      {
+        "id": "snapped",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "failing": [],
+        "note": "every labelled cell that holds a figure was read on a grid"
+      },
+      {
+        "id": "empty_cells",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "failing": [],
+        "note": "labelled cells with no figure on the key colour: skip them with -"
+      },
+      {
+        "id": "edge_touch",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "failing": [],
+        "note": "a figure touches the edge of its read area: it may be cut off, or a neighbour reaches into the cell; regenerate with more margin"
+      },
+      {
+        "id": "block_size",
+        "status": "warn",
+        "value": {
+          "guard": 0.145,
+          "villager-toma": 0.069,
+          "scout-kael": 0.103,
+          "street-lamp": 0.162,
+          "torch-stand": 0.081,
+          "wooden-bench": 0.215
+        },
+        "threshold": 0.15,
+        "failing": [
+          "street-lamp",
+          "wooden-bench"
+        ],
+        "median": [
+          8.46,
+          9.114
+        ],
+        "note": "props drawn in one picture share one block size: a prop whose block width or height is more than this share off the sheet's median was most likely read on another grid; look at it and give --period-for LABEL=PX (needs three props or more)"
+      },
+      {
+        "id": "finder",
+        "status": "skipped",
+        "value": [],
+        "threshold": null,
+        "note": "props whose grid came from the autocorrelation (the FFT found no clear peak): look at these first"
+      },
+      {
+        "id": "purity",
+        "status": "skipped",
+        "value": {
+          "guard": 0.7665,
+          "villager-toma": 0.7949,
+          "scout-kael": 0.8472,
+          "street-lamp": 0.7859,
+          "torch-stand": 0.8297,
+          "wooden-bench": 0.8187
+        },
+        "threshold": null,
+        "note": "the share of a block's pixels that have the block's colour; a low one is a hint, not a verdict"
+      },
+      {
+        "id": "block_shape",
+        "status": "skipped",
+        "value": {
+          "guard": 0.797,
+          "villager-toma": 0.882,
+          "scout-kael": 0.949,
+          "street-lamp": 1.091,
+          "torch-stand": 1.078
+        },
+        "threshold": 0.04,
+        "note": "width / height of the blocks, where they are not square: one pixel a block, so the prop is that much flatter (above 1) or narrower (below 1) than its picture"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../extra_npcs_props_raw_01/generated.png",
+        "sha256": "a29d097dae4610e4de587d61924655f06f5c81fc61eb447ce8cc1b3da2754151",
+        "bytes": 939679
+      }
+    ],
+    "outputs": [
+      {
+        "path": "guard.png",
+        "sha256": "8c14e1b552663097591216bb4a905cfeb3f363084d654ae81d77bd6447d8d89e",
+        "bytes": 1517
+      },
+      {
+        "path": "villager-toma.png",
+        "sha256": "815727e6397711ab2db51b81a41ab9a25ef048b138b94850a10ad2ecda4c4318",
+        "bytes": 1087
+      },
+      {
+        "path": "scout-kael.png",
+        "sha256": "22616bb40e65cd1361715aa3cb0798eecec68a29932cc1a7d2a955975b57e5a9",
+        "bytes": 1050
+      },
+      {
+        "path": "street-lamp.png",
+        "sha256": "38a0a15db51813e8384ebf27d8cdca412991e838829f7fac8570499462f92424",
+        "bytes": 979
+      },
+      {
+        "path": "torch-stand.png",
+        "sha256": "be34a48f86be566298b09468b8ace48193036dba5b2cea88e163b495d06361fa",
+        "bytes": 809
+      },
+      {
+        "path": "wooden-bench.png",
+        "sha256": "2bca61e3e706e2f7988e60854fd6c590251b42c48086ea78a773d1d2eea8ddcd",
+        "bytes": 1086
+      },
+      {
+        "path": "sheet.png",
+        "sha256": "43cd016eede38350c6d34592c72be526d0a3793984c3b13ff5d9fae36821e75a",
+        "bytes": 6601
+      },
+      {
+        "path": "boxes.json",
+        "sha256": "1694fa1817b4043ca17609510fbd4bebdf325df4c97ea0a662c08af68408bb6b",
+        "bytes": 894
+      },
+      {
+        "path": "contact-x4.png",
+        "sha256": "716e028c1e629c0c8ade2dbd027361a7ed28f07c43a1e76b8896a67d52c75aab",
+        "bytes": 15813
+      }
+    ],
+    "tool": {
+      "name": "snap_prop_sheet",
+      "version": "1.1.3"
+    }
+  }
+}

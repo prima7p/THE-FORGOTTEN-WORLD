@@ -1,0 +1,61 @@
+{
+  "schema": "forge-crop-boxes/v1",
+  "items": [
+    {
+      "id": "cottage",
+      "box": [
+        3,
+        3,
+        94,
+        114
+      ]
+    },
+    {
+      "id": "inn",
+      "box": [
+        96,
+        3,
+        218,
+        123
+      ]
+    },
+    {
+      "id": "blacksmith",
+      "box": [
+        220,
+        3,
+        341,
+        110
+      ]
+    },
+    {
+      "id": "well",
+      "box": [
+        343,
+        3,
+        395,
+        68
+      ]
+    },
+    {
+      "id": "oak-tree",
+      "box": [
+        397,
+        3,
+        481,
+        96
+      ],
+      "display_name": "oak_tree"
+    },
+    {
+      "id": "ancient-tree",
+      "box": [
+        483,
+        3,
+        572,
+        100
+      ],
+      "display_name": "ancient_tree"
+    }
+  ]
+}

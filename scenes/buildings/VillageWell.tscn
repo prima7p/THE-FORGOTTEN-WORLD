@@ -1,10 +1,10 @@
 [gd_scene load_steps=5 format=3]
 
-[ext_resource type="Texture2D" path="res://assets/sprites/prop_well.png" id="1_tex"]
+[ext_resource type="Texture2D" path="res://assets/forge_assets/buildings/well_1x.png" id="1_tex"]
 [ext_resource type="Script" path="res://scripts/systems/world_interactable.gd" id="2_inter"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_well"]
-size = Vector2(30, 16)
+size = Vector2(34, 18)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_inter"]
 radius = 24.0
@@ -15,11 +15,11 @@ collision_layer = 1
 collision_mask = 0
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(0, -24)
+position = Vector2(0, -30)
 texture = ExtResource("1_tex")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(0, -8)
+position = Vector2(0, -9)
 shape = SubResource("RectangleShape2D_well")
 
 [node name="InteractArea" type="Area2D" parent="."]

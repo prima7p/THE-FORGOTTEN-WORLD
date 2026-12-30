@@ -1,0 +1,15 @@
+Detailed 2D pixel art top-down 3/4 RPG furniture and village prop sprite sheet in the exact same warm cozy fantasy indie RPG style as Sea of Stars, Eastward, and Stardew Valley, with clean dark warm-brown outlines, vibrant harmonious colors, crisp pixel clusters, and soft directional daylight from top-left.
+
+Arrange exactly 6 isolated objects in a clean 2 rows by 3 columns grid with generous empty space between every object and from all image borders (nothing touches any edge or neighboring object). Solid flat bright magenta (#FF00FF) background everywhere with NO floor ground, NO text, NO labels, NO grid lines, and NO cast drop shadows on the magenta background.
+
+Row 1 (3 medieval village crate & tavern interior furniture props, 3/4 top-down RPG view):
+- Top-left: Cozy cluster of 1 wooden oak barrel with iron hoops next to 1 strapped wooden supply crate.
+- Top-center: Medieval Tavern & Shop Oak Reception Counter (front-facing wide wooden counter desk with open ledger book and small brass candlestick on top).
+- Top-right: Cozy Medieval Wooden Bed with dark oak headboard, plump cream pillow, and warm burgundy-red quilted blanket folded neatly.
+
+Row 2 (3 interior table & RPG pickup props, 3/4 top-down RPG view):
+- Bottom-left: Carved Oak Medieval Study Table with open antique leather chronicle book, feather quill inkpot, and glowing candle on top.
+- Bottom-center: Sparkling Ruby-Red Glass Health Potion flask with cork stopper and bright crimson liquid shine.
+- Bottom-right: Ancient Golden Mystic Amulet medallion set with a glowing cyan spirit crystal gem.
+
+Crisp 16-bit / 32-bit pixel art pixels, uniform texel density, zero anti-aliasing halo against the flat #FF00FF magenta background. Size 1536x1024 landscape.

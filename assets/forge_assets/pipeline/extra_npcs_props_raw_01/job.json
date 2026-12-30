@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "provider": "google",
+  "kind": "image",
+  "route": "antigravity-cli",
+  "requestedModel": "agy-image_gen",
+  "options": {
+    "tool": "image_gen"
+  },
+  "promptSha256": "7c5f72d9acb4f86e6df50d05a6833efa8d8cf432fcbd41757a4d83ee8f747dbe",
+  "fingerprint": "98510da00a3e64499d19d4fafef5c6697201e4b88264dcf82c15a41ef8aa7c0a",
+  "estimate": {
+    "usd": 0.0,
+    "currency": "USD",
+    "pricesVersion": "2026-12-27",
+    "items": [],
+    "basis": "subscription quota call: no per-call USD price; counted by call caps"
+  },
+  "consent": {
+    "provider": "google",
+    "model": "agy-image_gen",
+    "calls": 1,
+    "estimateUsd": 0.0,
+    "route": "antigravity-cli",
+    "quota": true,
+    "account": "the user's own Antigravity sign-in",
+    "note": "uses the subscription quota of that sign-in, never API credit"
+  },
+  "artSource": "host_image",
+  "execution": "execute",
+  "status": "done",
+  "receipt": {
+    "startedAt": "2026-12-30T11:04:06.566Z",
+    "submittedAt": "2026-12-30T11:04:06.576Z",
+    "completedAt": "2026-12-30T11:04:59.466Z",
+    "wallMs": 52900,
+    "providerMs": 52663,
+    "attempt": 1,
+    "purpose": "route_media image",
+    "toolVersion": "cli_media/1.1.3",
+    "outcomeCode": "ok"
+  },
+  "ledger": {
+    "projectDir": "../../../..",
+    "reservationId": "86dd77c67ee44f52a43c5b8635be5d8e",
+    "status": "done"
+  },
+  "cliRun": {
+    "tool": "agy",
+    "runId": "fb1c71cd0ebe41cda86f5a827ea5402f",
+    "cwd": "assets/forge_assets/pipeline/.extra_npcs_props_raw_01.forge-cli-fb1c71cd0ebe-ad6dfd8a",
+    "startedAt": "2026-12-30T11:04:06.566Z",
+    "version": "1.6.6",
+    "versionText": "1.6.6",
+    "recipe": "agy-stream-image/1",
+    "home": "AGY_HOME",
+    "verifiedBefore": false,
+    "conversationId": "2280d5e3-9283-4f8a-ac50-7559122d1ce7",
+    "conversations": [
+      "82be315c-a7ac-43c6-b525-ed6c748754f0"
+    ],
+    "sourceRel": "brain/2280d5e3-9283-4f8a-ac50-7559122d1ce7/village_npcs_props_spritesheet_1798628685371.jpg"
+  },
+  "adoption": {
+    "method": "native-run-folder",
+    "source": "AGY_HOME/brain/2280d5e3-9283-4f8a-ac50-7559122d1ce7/village_npcs_props_spritesheet_1798628685371.jpg",
+    "sourceSha256": "c5fad7eaa85f36755b97411c5ca9ffed2eb0df9d8234104d6e70742f13e14016",
+    "sourceMtime": "2026-12-30T11:04:45Z",
+    "freshAfter": "2026-12-30T11:04:06.580Z",
+    "checks": [
+      "inside AGY_HOME/brain/<conversation>/ or the run folder",
+      "no symlink or junction",
+      "regular file of a sane size",
+      "newer than the run",
+      "magic bytes",
+      "decodes",
+      "named in the agent's answer, else the newest image of the run",
+      "not a reference image",
+      "PNG (converted when agy saved another format)",
+      "exclusive copy with matching sha256"
+    ],
+    "finalAnswerNamesFile": true,
+    "locatedBy": "answer",
+    "converted": {
+      "from": "JPEG",
+      "to": "PNG",
+      "sourceBytes": 490830,
+      "sourceSize": [
+        1248,
+        832
+      ]
+    }
+  },
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "a29d097dae4610e4de587d61924655f06f5c81fc61eb447ce8cc1b3da2754151",
+    "bytes": 939679,
+    "format": "PNG",
+    "size": [
+      1248,
+      832
+    ]
+  }
+}

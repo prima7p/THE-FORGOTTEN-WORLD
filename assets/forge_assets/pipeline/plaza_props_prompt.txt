@@ -1,0 +1,15 @@
+Detailed 2D pixel art top-down 3/4 RPG prop sprite sheet in the exact same warm cozy fantasy indie RPG style as Sea of Stars, Eastward, and Stardew Valley, with clean dark warm-brown outlines, vibrant harmonious colors, crisp pixel clusters, and soft directional daylight from top-left.
+
+Arrange exactly 6 isolated objects in a clean 2 rows by 3 columns grid with generous empty space between every object and from all image borders (nothing touches any edge or neighboring object). Solid flat bright magenta (#FF00FF) background everywhere with NO floor ground, NO grass patches, NO text, NO labels, NO grid lines, and NO cast drop shadows on the magenta background.
+
+Row 1 (3 medieval village plaza landmarks, front-facing 3/4 top-down RPG view):
+- Top-left: Ornate Ancient Stone Village Fountain with mossy carved round stone basin, tiered central stone pedestal, sparkling turquoise-blue water splashing down into the pool.
+- Top-center: Medieval Wooden Quest Bulletin Board with timber A-frame posts, small pitched brown shingle roof canopy, and 4 cream parchment quest notices pinned on a cork/wood board.
+- Top-right: Traditional Village Food Market Stall with sturdy oak counter, red-and-cream striped cloth canopy awning, wicker baskets filled with golden bread loaves, red apples, and fresh vegetables.
+
+Row 2 (3 medieval village market, gate & forest landmarks, front-facing 3/4 top-down RPG view):
+- Bottom-left: Village Potion & Goods Market Stall with sturdy oak counter, royal-blue-and-gold striped cloth canopy awning, sparkling colorful glass potion bottles (red, blue, green) and rolled scrolls on display.
+- Bottom-center: Grand Ancient Village Entrance Archway made of mossy weathered stone pillars and heavy carved oak timber beam overhead, vines on the stone, and two warm glowing iron lanterns hanging from the archway.
+- Bottom-right: Mystic Ancient Rune Monolith, tall weathered grey-blue standing stone obelisk draped with dark moss and glowing cyan-turquoise carved magic runes running down its center.
+
+Crisp 16-bit / 32-bit pixel art pixels, uniform texel density across all 6 sprites, zero anti-aliasing halo against the flat #FF00FF magenta background. Size 1536x1024 landscape.

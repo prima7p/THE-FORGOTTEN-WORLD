@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3]
 
 [ext_resource type="Script" path="res://scripts/npc/dialogue_ui.gd" id="1_dlg"]
-[ext_resource type="Texture2D" path="res://assets/sprites/portrait_elder.png" id="2_port"]
+[ext_resource type="Texture2D" path="res://assets/forge_assets/portraits/portrait_elder_forge.png" id="2_port"]
 
 [node name="DialoguePanel" type="Control"]
 layout_mode = 3

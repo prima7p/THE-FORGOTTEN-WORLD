@@ -1,0 +1,55 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/forge_assets/props/village_entrance_1x.png" id="1_tex"]
+[ext_resource type="Texture2D" path="res://assets/sprites/light_glow.png" id="2_glow"]
+[ext_resource type="Script" path="res://scripts/systems/world_interactable.gd" id="3_int"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pillar"]
+size = Vector2(14, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sign"]
+size = Vector2(28, 22)
+
+[node name="VillageEntrance" type="StaticBody2D"]
+y_sort_enabled = true
+collision_layer = 1
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -44)
+texture = ExtResource("1_tex")
+
+[node name="LanternL" type="PointLight2D" parent="." groups=["village_lights"]]
+position = Vector2(-14, -44)
+color = Color(1, 0.84, 0.45, 1)
+energy = 0.75
+texture = ExtResource("2_glow")
+texture_scale = 1.5
+
+[node name="LanternR" type="PointLight2D" parent="." groups=["village_lights"]]
+position = Vector2(14, -48)
+color = Color(1, 0.84, 0.45, 1)
+energy = 0.75
+texture = ExtResource("2_glow")
+texture_scale = 1.5
+
+[node name="PillarColL" type="CollisionShape2D" parent="."]
+position = Vector2(-33, -6)
+shape = SubResource("RectangleShape2D_pillar")
+
+[node name="PillarColR" type="CollisionShape2D" parent="."]
+position = Vector2(33, -6)
+shape = SubResource("RectangleShape2D_pillar")
+
+[node name="WelcomeSign" type="Area2D" parent="."]
+position = Vector2(-33, 6)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("3_int")
+kind = "sign"
+prompt_label_text = "[E] Baca Gerbang Ancient Village"
+title_text = "Gerbang Selatan Ancient Village"
+message_text = "Selamat datang di ANCIENT VILLAGE — gerbang utama menuju rahasia Mystic Island: The Forgotten World. Ikuti jalan batu ke utara menuju Alun-Alun Air Mancur & Sumur Kuno."
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WelcomeSign"]
+shape = SubResource("RectangleShape2D_sign")

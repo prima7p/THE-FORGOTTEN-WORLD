@@ -1,0 +1,50 @@
+{
+  "schema": "forge-crop-boxes/v1",
+  "items": [
+    {
+      "id": "elder",
+      "box": [
+        3,
+        3,
+        25,
+        35
+      ]
+    },
+    {
+      "id": "merchant",
+      "box": [
+        27,
+        3,
+        46,
+        41
+      ]
+    },
+    {
+      "id": "blacksmith",
+      "box": [
+        48,
+        3,
+        69,
+        39
+      ]
+    },
+    {
+      "id": "innkeeper",
+      "box": [
+        71,
+        3,
+        90,
+        36
+      ]
+    },
+    {
+      "id": "villager",
+      "box": [
+        92,
+        3,
+        109,
+        36
+      ]
+    }
+  ]
+}

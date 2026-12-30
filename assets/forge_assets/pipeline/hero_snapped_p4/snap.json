@@ -1,0 +1,1182 @@
+{
+  "schema": "generate2dmap.prop_snap.v1",
+  "tool": {
+    "name": "snap_prop_sheet",
+    "version": "1.1.3"
+  },
+  "source": {
+    "path": "../../characters/player_forge_sheet.png",
+    "sha256": "720dff1a895ad8924006ccea5871affbd53af08547b8c688033d501be5566678",
+    "bytes": 1232146,
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  "grid": {
+    "rows": 4,
+    "cols": 4,
+    "rounding": "nearest"
+  },
+  "inset": 6,
+  "colors": 40,
+  "key": "magenta",
+  "period": 4.0,
+  "period_for": {},
+  "items": [
+    {
+      "label": "down-0",
+      "display_name": "down_0",
+      "cell": 0,
+      "cell_box": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "read_box": [
+        6,
+        6,
+        250,
+        250
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        27,
+        50
+      ],
+      "colours": 36,
+      "edge_touch": true,
+      "block_px": [
+        4.005,
+        3.91
+      ],
+      "period": [
+        4.005,
+        3.91
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9408,
+      "fixes": {
+        "key_tinted": 4,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "down-0.png",
+        "sha256": "a674e0cb9592ec7de2f8774ff1aa23ec1506d1be6c64afa9e566a699e249e258",
+        "bytes": 1870
+      },
+      "sheet_box": [
+        3,
+        3,
+        32,
+        55
+      ]
+    },
+    {
+      "label": "down-1",
+      "display_name": "down_1",
+      "cell": 1,
+      "cell_box": [
+        256,
+        0,
+        512,
+        256
+      ],
+      "read_box": [
+        262,
+        6,
+        506,
+        250
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        28,
+        49
+      ],
+      "colours": 38,
+      "edge_touch": true,
+      "block_px": [
+        4.005,
+        3.98
+      ],
+      "period": [
+        4.005,
+        3.98
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9238,
+      "fixes": {
+        "key_tinted": 2,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "down-1.png",
+        "sha256": "08b67f5659787bb400e499548d217fa39a66ffb43cb36fc7510c8d0ad5ab7728",
+        "bytes": 1989
+      },
+      "sheet_box": [
+        34,
+        3,
+        64,
+        54
+      ]
+    },
+    {
+      "label": "down-2",
+      "display_name": "down_2",
+      "cell": 2,
+      "cell_box": [
+        512,
+        0,
+        768,
+        256
+      ],
+      "read_box": [
+        518,
+        6,
+        762,
+        250
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        27,
+        50
+      ],
+      "colours": 39,
+      "edge_touch": true,
+      "block_px": [
+        4.005,
+        3.91
+      ],
+      "period": [
+        4.005,
+        3.91
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9199,
+      "fixes": {
+        "key_tinted": 1,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "down-2.png",
+        "sha256": "e7452e602f278c694066b71fefa7e2c2601466472a360f4e5719b987a36793fc",
+        "bytes": 1949
+      },
+      "sheet_box": [
+        66,
+        3,
+        95,
+        55
+      ]
+    },
+    {
+      "label": "down-3",
+      "display_name": "down_3",
+      "cell": 3,
+      "cell_box": [
+        768,
+        0,
+        1024,
+        256
+      ],
+      "read_box": [
+        774,
+        6,
+        1018,
+        250
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        28,
+        50
+      ],
+      "colours": 38,
+      "edge_touch": true,
+      "block_px": [
+        4.04,
+        3.905
+      ],
+      "period": [
+        4.04,
+        3.905
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9482,
+      "fixes": {
+        "key_tinted": 5,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "down-3.png",
+        "sha256": "ceb1ed07310056130f630dd09632f82676d397127a5ac1cb7ffdbd70afcb5778",
+        "bytes": 2050
+      },
+      "sheet_box": [
+        97,
+        3,
+        127,
+        55
+      ]
+    },
+    {
+      "label": "up-0",
+      "display_name": "up_0",
+      "cell": 4,
+      "cell_box": [
+        0,
+        256,
+        256,
+        512
+      ],
+      "read_box": [
+        6,
+        262,
+        250,
+        506
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        27,
+        49
+      ],
+      "colours": 37,
+      "edge_touch": false,
+      "block_px": [
+        4.04,
+        4.11
+      ],
+      "period": [
+        4.04,
+        4.11
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.957,
+      "fixes": {
+        "key_tinted": 4,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "up-0.png",
+        "sha256": "e7163a77db6fb55f94d9fd013b91167269c729c94383b55f67467b8e8d0234e2",
+        "bytes": 1723
+      },
+      "sheet_box": [
+        129,
+        3,
+        158,
+        54
+      ]
+    },
+    {
+      "label": "up-1",
+      "display_name": "up_1",
+      "cell": 5,
+      "cell_box": [
+        256,
+        256,
+        512,
+        512
+      ],
+      "read_box": [
+        262,
+        262,
+        506,
+        506
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        28,
+        51
+      ],
+      "colours": 39,
+      "edge_touch": false,
+      "block_px": [
+        3.88,
+        3.965
+      ],
+      "period": [
+        3.88,
+        3.965
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9636,
+      "fixes": {
+        "key_tinted": 1,
+        "islands": 0,
+        "holes": 1
+      },
+      "image": {
+        "path": "up-1.png",
+        "sha256": "fab79a01197887dfb06846cbc7c6315a1c0a43efea999eed68293671204f25aa",
+        "bytes": 1844
+      },
+      "sheet_box": [
+        160,
+        3,
+        190,
+        56
+      ]
+    },
+    {
+      "label": "up-2",
+      "display_name": "up_2",
+      "cell": 6,
+      "cell_box": [
+        512,
+        256,
+        768,
+        512
+      ],
+      "read_box": [
+        518,
+        262,
+        762,
+        506
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        27,
+        49
+      ],
+      "colours": 34,
+      "edge_touch": false,
+      "block_px": [
+        3.965,
+        4.12
+      ],
+      "period": [
+        3.965,
+        4.12
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9647,
+      "fixes": {
+        "key_tinted": 12,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "up-2.png",
+        "sha256": "a90f0831cdd2e02a162e149936933f3b7dc004fd2c24516f2d35801d285ab25a",
+        "bytes": 1680
+      },
+      "sheet_box": [
+        192,
+        3,
+        221,
+        54
+      ]
+    },
+    {
+      "label": "up-3",
+      "display_name": "up_3",
+      "cell": 7,
+      "cell_box": [
+        768,
+        256,
+        1024,
+        512
+      ],
+      "read_box": [
+        774,
+        262,
+        1018,
+        506
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        27,
+        50
+      ],
+      "colours": 36,
+      "edge_touch": false,
+      "block_px": [
+        3.88,
+        4.06
+      ],
+      "period": [
+        3.88,
+        4.06
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9726,
+      "fixes": {
+        "key_tinted": 4,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "up-3.png",
+        "sha256": "72e65a7bd36b68aeb3cf977fffd8e7f2928b67e61ff23ba92946f696530c2e9a",
+        "bytes": 1768
+      },
+      "sheet_box": [
+        223,
+        3,
+        252,
+        55
+      ]
+    },
+    {
+      "label": "left-0",
+      "display_name": "left_0",
+      "cell": 8,
+      "cell_box": [
+        0,
+        512,
+        256,
+        768
+      ],
+      "read_box": [
+        6,
+        518,
+        250,
+        762
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        26,
+        50
+      ],
+      "colours": 37,
+      "edge_touch": false,
+      "block_px": [
+        3.925,
+        3.965
+      ],
+      "period": [
+        3.925,
+        3.965
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9536,
+      "fixes": {
+        "key_tinted": 3,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "left-0.png",
+        "sha256": "1b650de68b6910a965e9f8ac4c9abea9d8671e48daeeea848ef11dae6d78fa10",
+        "bytes": 1686
+      },
+      "sheet_box": [
+        254,
+        3,
+        282,
+        55
+      ]
+    },
+    {
+      "label": "left-1",
+      "display_name": "left_1",
+      "cell": 9,
+      "cell_box": [
+        256,
+        512,
+        512,
+        768
+      ],
+      "read_box": [
+        262,
+        518,
+        506,
+        762
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        27,
+        49
+      ],
+      "colours": 37,
+      "edge_touch": false,
+      "block_px": [
+        3.93,
+        4.02
+      ],
+      "period": [
+        3.93,
+        4.02
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9517,
+      "fixes": {
+        "key_tinted": 7,
+        "islands": 0,
+        "holes": 1
+      },
+      "image": {
+        "path": "left-1.png",
+        "sha256": "450bfb8aa5e7e5d8a55850366e10263bb51d3cff165bc131595c488e7734bd4e",
+        "bytes": 1909
+      },
+      "sheet_box": [
+        284,
+        3,
+        313,
+        54
+      ]
+    },
+    {
+      "label": "left-2",
+      "display_name": "left_2",
+      "cell": 10,
+      "cell_box": [
+        512,
+        512,
+        768,
+        768
+      ],
+      "read_box": [
+        518,
+        518,
+        762,
+        762
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        25,
+        50
+      ],
+      "colours": 38,
+      "edge_touch": false,
+      "block_px": [
+        4.085,
+        3.965
+      ],
+      "period": [
+        4.085,
+        3.965
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9449,
+      "fixes": {
+        "key_tinted": 3,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "left-2.png",
+        "sha256": "97c620c0bd188d6f4291f0b5310bcf8f528c462228bda45d82744e580591146a",
+        "bytes": 1604
+      },
+      "sheet_box": [
+        315,
+        3,
+        342,
+        55
+      ]
+    },
+    {
+      "label": "left-3",
+      "display_name": "left_3",
+      "cell": 11,
+      "cell_box": [
+        768,
+        512,
+        1024,
+        768
+      ],
+      "read_box": [
+        774,
+        518,
+        1018,
+        762
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        27,
+        50
+      ],
+      "colours": 38,
+      "edge_touch": false,
+      "block_px": [
+        3.93,
+        3.945
+      ],
+      "period": [
+        3.93,
+        3.945
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.96,
+      "fixes": {
+        "key_tinted": 4,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "left-3.png",
+        "sha256": "d2a21bb49c2d4398501bf926b576c7c9c5b6eb8574f62da12736f0df4ab5058e",
+        "bytes": 1906
+      },
+      "sheet_box": [
+        344,
+        3,
+        373,
+        55
+      ]
+    },
+    {
+      "label": "right-0",
+      "display_name": "right_0",
+      "cell": 12,
+      "cell_box": [
+        0,
+        768,
+        256,
+        1024
+      ],
+      "read_box": [
+        6,
+        774,
+        250,
+        1018
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        25,
+        51
+      ],
+      "colours": 37,
+      "edge_touch": false,
+      "block_px": [
+        4.055,
+        3.965
+      ],
+      "period": [
+        4.055,
+        3.965
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9356,
+      "fixes": {
+        "key_tinted": 3,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "right-0.png",
+        "sha256": "d6f8daf82ec7cb65c47db0c6f9a9626c22da1730605d1986f9b2752bf67549ae",
+        "bytes": 1707
+      },
+      "sheet_box": [
+        375,
+        3,
+        402,
+        56
+      ]
+    },
+    {
+      "label": "right-1",
+      "display_name": "right_1",
+      "cell": 13,
+      "cell_box": [
+        256,
+        768,
+        512,
+        1024
+      ],
+      "read_box": [
+        262,
+        774,
+        506,
+        1018
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        27,
+        50
+      ],
+      "colours": 38,
+      "edge_touch": false,
+      "block_px": [
+        3.965,
+        3.985
+      ],
+      "period": [
+        3.965,
+        3.985
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9482,
+      "fixes": {
+        "key_tinted": 3,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "right-1.png",
+        "sha256": "1dea4ab399c570adad2bfde96d8a81b76b63f796370e8424d4401641b955d685",
+        "bytes": 1925
+      },
+      "sheet_box": [
+        404,
+        3,
+        433,
+        55
+      ]
+    },
+    {
+      "label": "right-2",
+      "display_name": "right_2",
+      "cell": 14,
+      "cell_box": [
+        512,
+        768,
+        768,
+        1024
+      ],
+      "read_box": [
+        518,
+        774,
+        762,
+        1018
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        25,
+        51
+      ],
+      "colours": 37,
+      "edge_touch": false,
+      "block_px": [
+        4.045,
+        3.965
+      ],
+      "period": [
+        4.045,
+        3.965
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9354,
+      "fixes": {
+        "key_tinted": 3,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "right-2.png",
+        "sha256": "5a097f2f8e18e39316b46870e3889559b17b18e8b11d3c4da5de4e296dfdd11f",
+        "bytes": 1636
+      },
+      "sheet_box": [
+        435,
+        3,
+        462,
+        56
+      ]
+    },
+    {
+      "label": "right-3",
+      "display_name": "right_3",
+      "cell": 15,
+      "cell_box": [
+        768,
+        768,
+        1024,
+        1024
+      ],
+      "read_box": [
+        774,
+        774,
+        1018,
+        1018
+      ],
+      "period_given": 4.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        27,
+        49
+      ],
+      "colours": 37,
+      "edge_touch": false,
+      "block_px": [
+        4.08,
+        4.0
+      ],
+      "period": [
+        4.08,
+        4.0
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.9431,
+      "fixes": {
+        "key_tinted": 3,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "right-3.png",
+        "sha256": "779f9e02d0cd17c71de2a8b4929f2c3005b3553ebdcb3ebdba7f1d646ca66334",
+        "bytes": 1806
+      },
+      "sheet_box": [
+        464,
+        3,
+        493,
+        54
+      ]
+    }
+  ],
+  "sheet": {
+    "path": "sheet.png",
+    "sha256": "0d779e60d0514eab677ad8e5b5ec793af48d9ee52162a21aa96ecb8337152dfb",
+    "bytes": 29520
+  },
+  "boxes": {
+    "path": "boxes.json",
+    "sha256": "1816390470c5d59886f2a21501d08fec1a94698a8d588fe03da05b7d3cc58bf4",
+    "bytes": 2247
+  },
+  "contact": {
+    "path": "contact-x4.png",
+    "sha256": "3f7adfc03575aee29f125290b86bce4d1ef64e664c3efd7285430edd2ea976f1",
+    "bytes": 55296
+  },
+  "engine": {
+    "sampling": "nearest",
+    "pixelArt": true,
+    "note": "draw the props with nearest sampling at whole-number zoom; make the prop pack with extract_prop_pack.py --input sheet.png --boxes-file boxes.json --component-mode all --min-component-area 1 --component-padding 0"
+  },
+  "warnings": [
+    "the sheet has transparent pixels; they are read over the key colour",
+    "edge_touch: down-0, down-1, down-2, down-3"
+  ],
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "snap_prop_sheet v1 (shared forge_pixelgrid): the sheet cut into rounded grid cells, each read inside an inset on the flat key colour; snap_picture (the cell's block size from the FFT of its edge profiles and a comb, or the finest strong autocorrelation period, or a given period; every block one colour; OKLab closest-pair merging down to --colors); drop_key_tinted, remove_islands (smaller than 3 px) and fill_single_holes; cropped to the prop's pixels; nearest previews only for review",
+    "notProven": [
+      "That each prop reads as the object asked for at game size: look at contact-x4.png.",
+      "That a prop has the size planned for it: its size is the number of blocks the model drew, not a number the prompt asked for; put the props beside the hero (pixel_look.py lineup) before they are placed.",
+      "That a cell holds one prop and nothing of its neighbours: a prop cut by the cell edge or a neighbour's part inside the cell is only flagged by edge_touch.",
+      "That a prop keeps the proportions of its picture: one pixel a block, so blocks that are not square give a flatter or narrower prop (block_shape)."
+    ],
+    "checks": [
+      {
+        "id": "snapped",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "failing": [],
+        "note": "every labelled cell that holds a figure was read on a grid"
+      },
+      {
+        "id": "empty_cells",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "failing": [],
+        "note": "labelled cells with no figure on the key colour: skip them with -"
+      },
+      {
+        "id": "edge_touch",
+        "status": "warn",
+        "value": 4,
+        "threshold": 0,
+        "failing": [
+          "down-0",
+          "down-1",
+          "down-2",
+          "down-3"
+        ],
+        "note": "a figure touches the edge of its read area: it may be cut off, or a neighbour reaches into the cell; regenerate with more margin"
+      },
+      {
+        "id": "block_size",
+        "status": "pass",
+        "value": {
+          "down-0": 0.014,
+          "down-1": 0.004,
+          "down-2": 0.014,
+          "down-3": 0.015,
+          "up-0": 0.037,
+          "up-1": 0.031,
+          "up-2": 0.039,
+          "up-3": 0.031,
+          "left-0": 0.02,
+          "left-1": 0.019,
+          "left-2": 0.02,
+          "left-3": 0.019,
+          "right-0": 0.012,
+          "right-1": 0.01,
+          "right-2": 0.01,
+          "right-3": 0.019
+        },
+        "threshold": 0.15,
+        "failing": [],
+        "median": [
+          4.005,
+          3.965
+        ],
+        "note": "props drawn in one picture share one block size: a prop whose block width or height is more than this share off the sheet's median was most likely read on another grid; look at it and give --period-for LABEL=PX (needs three props or more)"
+      },
+      {
+        "id": "finder",
+        "status": "skipped",
+        "value": [],
+        "threshold": null,
+        "note": "props whose grid came from the autocorrelation (the FFT found no clear peak): look at these first"
+      },
+      {
+        "id": "purity",
+        "status": "skipped",
+        "value": {
+          "down-0": 0.9408,
+          "down-1": 0.9238,
+          "down-2": 0.9199,
+          "down-3": 0.9482,
+          "up-0": 0.957,
+          "up-1": 0.9636,
+          "up-2": 0.9647,
+          "up-3": 0.9726,
+          "left-0": 0.9536,
+          "left-1": 0.9517,
+          "left-2": 0.9449,
+          "left-3": 0.96,
+          "right-0": 0.9356,
+          "right-1": 0.9482,
+          "right-2": 0.9354,
+          "right-3": 0.9431
+        },
+        "threshold": null,
+        "note": "the share of a block's pixels that have the block's colour; a low one is a hint, not a verdict"
+      },
+      {
+        "id": "block_shape",
+        "status": "skipped",
+        "value": {
+          "up-3": 0.956
+        },
+        "threshold": 0.04,
+        "note": "width / height of the blocks, where they are not square: one pixel a block, so the prop is that much flatter (above 1) or narrower (below 1) than its picture"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../characters/player_forge_sheet.png",
+        "sha256": "720dff1a895ad8924006ccea5871affbd53af08547b8c688033d501be5566678",
+        "bytes": 1232146
+      }
+    ],
+    "outputs": [
+      {
+        "path": "down-0.png",
+        "sha256": "a674e0cb9592ec7de2f8774ff1aa23ec1506d1be6c64afa9e566a699e249e258",
+        "bytes": 1870
+      },
+      {
+        "path": "down-1.png",
+        "sha256": "08b67f5659787bb400e499548d217fa39a66ffb43cb36fc7510c8d0ad5ab7728",
+        "bytes": 1989
+      },
+      {
+        "path": "down-2.png",
+        "sha256": "e7452e602f278c694066b71fefa7e2c2601466472a360f4e5719b987a36793fc",
+        "bytes": 1949
+      },
+      {
+        "path": "down-3.png",
+        "sha256": "ceb1ed07310056130f630dd09632f82676d397127a5ac1cb7ffdbd70afcb5778",
+        "bytes": 2050
+      },
+      {
+        "path": "up-0.png",
+        "sha256": "e7163a77db6fb55f94d9fd013b91167269c729c94383b55f67467b8e8d0234e2",
+        "bytes": 1723
+      },
+      {
+        "path": "up-1.png",
+        "sha256": "fab79a01197887dfb06846cbc7c6315a1c0a43efea999eed68293671204f25aa",
+        "bytes": 1844
+      },
+      {
+        "path": "up-2.png",
+        "sha256": "a90f0831cdd2e02a162e149936933f3b7dc004fd2c24516f2d35801d285ab25a",
+        "bytes": 1680
+      },
+      {
+        "path": "up-3.png",
+        "sha256": "72e65a7bd36b68aeb3cf977fffd8e7f2928b67e61ff23ba92946f696530c2e9a",
+        "bytes": 1768
+      },
+      {
+        "path": "left-0.png",
+        "sha256": "1b650de68b6910a965e9f8ac4c9abea9d8671e48daeeea848ef11dae6d78fa10",
+        "bytes": 1686
+      },
+      {
+        "path": "left-1.png",
+        "sha256": "450bfb8aa5e7e5d8a55850366e10263bb51d3cff165bc131595c488e7734bd4e",
+        "bytes": 1909
+      },
+      {
+        "path": "left-2.png",
+        "sha256": "97c620c0bd188d6f4291f0b5310bcf8f528c462228bda45d82744e580591146a",
+        "bytes": 1604
+      },
+      {
+        "path": "left-3.png",
+        "sha256": "d2a21bb49c2d4398501bf926b576c7c9c5b6eb8574f62da12736f0df4ab5058e",
+        "bytes": 1906
+      },
+      {
+        "path": "right-0.png",
+        "sha256": "d6f8daf82ec7cb65c47db0c6f9a9626c22da1730605d1986f9b2752bf67549ae",
+        "bytes": 1707
+      },
+      {
+        "path": "right-1.png",
+        "sha256": "1dea4ab399c570adad2bfde96d8a81b76b63f796370e8424d4401641b955d685",
+        "bytes": 1925
+      },
+      {
+        "path": "right-2.png",
+        "sha256": "5a097f2f8e18e39316b46870e3889559b17b18e8b11d3c4da5de4e296dfdd11f",
+        "bytes": 1636
+      },
+      {
+        "path": "right-3.png",
+        "sha256": "779f9e02d0cd17c71de2a8b4929f2c3005b3553ebdcb3ebdba7f1d646ca66334",
+        "bytes": 1806
+      },
+      {
+        "path": "sheet.png",
+        "sha256": "0d779e60d0514eab677ad8e5b5ec793af48d9ee52162a21aa96ecb8337152dfb",
+        "bytes": 29520
+      },
+      {
+        "path": "boxes.json",
+        "sha256": "1816390470c5d59886f2a21501d08fec1a94698a8d588fe03da05b7d3cc58bf4",
+        "bytes": 2247
+      },
+      {
+        "path": "contact-x4.png",
+        "sha256": "3f7adfc03575aee29f125290b86bce4d1ef64e664c3efd7285430edd2ea976f1",
+        "bytes": 55296
+      }
+    ],
+    "tool": {
+      "name": "snap_prop_sheet",
+      "version": "1.1.3"
+    }
+  }
+}

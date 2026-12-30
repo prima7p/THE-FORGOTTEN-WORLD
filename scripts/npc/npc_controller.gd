@@ -18,6 +18,7 @@ extends StaticBody2D
 
 var idle_timer: float = 0.0
 var bob_time: float = 0.0
+var marker_base_y: float = -24.0
 var tex_excl: Texture2D = preload("res://assets/sprites/ui_quest_excl.png")
 var tex_check: Texture2D = preload("res://assets/sprites/ui_quest_check.png")
 
@@ -26,6 +27,10 @@ func _ready() -> void:
 	add_to_group("npcs")
 	if sprite_texture != null and sprite != null:
 		sprite.texture = sprite_texture
+	if sprite != null and sprite.texture != null:
+		var fh := float(sprite.texture.get_height()) / float(maxi(1, sprite.vframes))
+		sprite.position.y = -roundf(fh * 0.5) + 1.0
+		marker_base_y = -fh - 6.0
 	if name_tag != null:
 		name_tag.text = display_name
 	if interact_area != null:
@@ -44,7 +49,7 @@ func _process(delta: float) -> void:
 		if sprite != null and sprite.hframes > 1:
 			sprite.frame = (sprite.frame + 1) % sprite.hframes
 	if quest_marker != null and quest_marker.visible:
-		quest_marker.position.y = -22.0 + sin(bob_time) * 2.0
+		quest_marker.position.y = marker_base_y + sin(bob_time) * 2.0
 
 
 func _refresh_quest_marker() -> void:

@@ -1,0 +1,159 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.1.3"
+  },
+  "created": "2026-12-30T10:51:14.038Z",
+  "name": "mystic_hero",
+  "subject": "young fantasy island adventurer in teal tunic, crimson scarf, chestnut hair, leather belt and boots",
+  "identity_recap": "young fantasy island adventurer in teal tunic, crimson scarf, chestnut hair, leather belt and boots (young chibi top-down RPG island adventurer with windswept chestnut brown hair, teal explorer tunic, red scarf, brown leather belt with gold buckle and pouch, brown cuffed leather boots)",
+  "facing": "front",
+  "view": "front view",
+  "finish": "pixel",
+  "class": "hero",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 788,
+    "top_margin_px": 138,
+    "lead_px": 0,
+    "preset": "hero",
+    "subject_bbox": [
+      299,
+      137,
+      725,
+      927
+    ],
+    "anchor": [
+      513.0,
+      927.0
+    ],
+    "opaque_area_px": 235932,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "3b6343cf615ea9a528dd81c36e9cd06bdfb91992d1fe17a4cd5a21fc4796d11b",
+      "bytes": 322661,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "ef4c07715271625b93aa6f4d5e62dff053f3a0c62863d0d9e97b96c6e828cfbb",
+      "bytes": 386371,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "be0d4030f19be5b35e576d95dc5054cd719d407fc24e927a7aeb6146feb321d3",
+      "bytes": 45544,
+      "size": [
+        512,
+        512
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "0e162d0a30894e96eb158a2c12960fdb9a7345581cb5e6f2bc0cccbde391e2d2",
+      "bytes": 999
+    },
+    "prompt": null
+  },
+  "references": [],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      512,
+      512
+    ],
+    "source_subject_bbox": [
+      211,
+      147,
+      373,
+      448
+    ],
+    "crop_box": [
+      205,
+      141,
+      379,
+      454
+    ],
+    "crop_margin_px": 6,
+    "scale": 2.617940199335548,
+    "offset": [
+      -252.43853820597997,
+      -246.83720930232556
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 3777,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "local:antigravity-cli",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "hero_still_input.png",
+    "source_sha256": "be0d4030f19be5b35e576d95dc5054cd719d407fc24e927a7aeb6146feb321d3",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "border_median",
+      "valid": true,
+      "ring_share": 1.0,
+      "coverage": 0.868133544921875,
+      "distance_from_declared": 0.0
+    },
+    "quality": "soft",
+    "interior_despill": false,
+    "qa": {
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.089302244850729,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 34568
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 8.7e-05,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": [
+    "the subject is upscaled x2.62 (301 px source height): detail will be soft; ask the route for a larger figure"
+  ]
+}

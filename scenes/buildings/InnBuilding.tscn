@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3]
 
 [ext_resource type="Script" path="res://scripts/systems/building_prop.gd" id="1_bprop"]
-[ext_resource type="Texture2D" path="res://assets/sprites/building_inn.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://assets/forge_assets/buildings/inn_1x.png" id="2_tex"]
 [ext_resource type="Script" path="res://scripts/systems/world_interactable.gd" id="3_inter"]
 [ext_resource type="Texture2D" path="res://assets/sprites/light_glow.png" id="4_glow"]
 
@@ -9,7 +9,7 @@
 size = Vector2(96, 46)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_door"]
-size = Vector2(24, 18)
+size = Vector2(40, 18)
 
 [node name="InnBuilding" type="StaticBody2D"]
 y_sort_enabled = true
@@ -21,21 +21,21 @@ door_enabled = true
 door_prompt = "[E] Masuk Moonlight Hearth Inn"
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(0, -42)
+position = Vector2(0, -56)
 texture = ExtResource("2_tex")
 
 [node name="DoorGlow" type="Sprite2D" parent="."]
 modulate = Color(1, 0.84, 0.45, 0.42)
-position = Vector2(0, -14)
-scale = Vector2(1.0, 0.8)
+position = Vector2(18, -28)
+scale = Vector2(1.1, 0.9)
 texture = ExtResource("4_glow")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(0, -23)
+position = Vector2(-4, -24)
 shape = SubResource("RectangleShape2D_inn")
 
 [node name="DoorArea" type="Area2D" parent="."]
-position = Vector2(0, 5)
+position = Vector2(-20, 5)
 collision_layer = 4
 collision_mask = 0
 script = ExtResource("3_inter")

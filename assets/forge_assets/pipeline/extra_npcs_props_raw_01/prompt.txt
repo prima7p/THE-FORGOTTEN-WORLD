@@ -1,0 +1,15 @@
+Detailed 2D pixel art top-down 3/4 RPG character and village prop sprite sheet in the exact same warm cozy fantasy indie RPG style as Sea of Stars, Eastward, and Stardew Valley, with clean dark warm-brown outlines, vibrant harmonious colors, crisp pixel clusters, and soft directional daylight from top-left.
+
+Arrange exactly 6 isolated objects in a clean 2 rows by 3 columns grid with generous empty space between every object and from all image borders (nothing touches any edge or neighboring object). Solid flat bright magenta (#FF00FF) background everywhere with NO floor ground, NO grass patches, NO text, NO labels, NO grid lines, and NO cast drop shadows on the magenta background.
+
+Row 1 (3 full-body front-facing fantasy RPG NPC characters standing upright, charming chibi-ish 3/4 RPG proportions matching Stardew Valley / Sea of Stars):
+- Top-left: Medieval Village Guard wearing shiny steel helmet with blue plume, navy-blue and gold trimmed tabard over chainmail, leather boots, holding an upright wooden halberd/spear.
+- Top-center: Friendly Village Farmer man with warm brown tousled hair, olive-green vest over cream linen shirt, brown trousers, leather belt and sturdy boots, cheerful expression.
+- Top-right: Forest Ranger Scout with dark emerald hooded cloak, tan tunic, leather cross-belt with satchel, brown boots, calm watchful expression.
+
+Row 2 (3 medieval village street props, 3/4 top-down RPG view):
+- Bottom-left: Medieval Wrought-Iron & Wood Street Lamp Post with ornate iron bracket and warm glowing golden amber glass lantern at the top.
+- Bottom-center: Rustic Stone & Iron Fire Torch Brazier Stand with crackling bright orange-yellow flame burning at the top.
+- Bottom-right: Cozy Carved Oak Wooden Park Bench with dark iron armrests, front-facing 3/4 top-down RPG view.
+
+Crisp 16-bit / 32-bit pixel art pixels, uniform texel density, zero anti-aliasing halo against the flat #FF00FF magenta background. Size 1536x1024 landscape.

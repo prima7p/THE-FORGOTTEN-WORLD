@@ -1,0 +1,64 @@
+{
+  "schema": "forge-crop-boxes/v1",
+  "items": [
+    {
+      "id": "guard",
+      "box": [
+        3,
+        3,
+        30,
+        37
+      ]
+    },
+    {
+      "id": "villager-toma",
+      "box": [
+        32,
+        3,
+        51,
+        36
+      ],
+      "display_name": "villager_toma"
+    },
+    {
+      "id": "scout-kael",
+      "box": [
+        53,
+        3,
+        73,
+        35
+      ],
+      "display_name": "scout_kael"
+    },
+    {
+      "id": "street-lamp",
+      "box": [
+        75,
+        3,
+        95,
+        49
+      ],
+      "display_name": "street_lamp"
+    },
+    {
+      "id": "torch-stand",
+      "box": [
+        97,
+        3,
+        113,
+        37
+      ],
+      "display_name": "torch_stand"
+    },
+    {
+      "id": "wooden-bench",
+      "box": [
+        115,
+        3,
+        156,
+        34
+      ],
+      "display_name": "wooden_bench"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Detailed 2D pixel art RPG character dialogue portrait sheet in the exact style of Stardew Valley, Sea of Stars, and Fire Emblem GBA, with expressive faces, clean dark warm-brown pixel outlines, vibrant harmonious fantasy colors, and crisp 16-bit/32-bit pixel shading.
+
+Arrange exactly 8 square character head-and-shoulders dialogue portraits in a clean 2 rows by 4 columns grid, evenly spaced with solid flat bright magenta (#FF00FF) borders/gutters separating every square portrait (no text, no names, no numbers). Each portrait has a soft warm parchment-teal/tavern gradient indoor background inside its own square portrait frame (no magenta inside the portraits).
+
+Row 1 (4 portraits, left to right):
+- Col 1: Wise old Village Elder wizard man with silver-white hair, full white beard, kind eyes, navy-blue robe with gold trim.
+- Col 2: Jolly Village Merchant man wearing a green feathered cap, warm smile, rosy cheeks, crimson tunic with gold trim.
+- Col 3: Sturdy Village Blacksmith man with thick dark-brown beard, warm gruff smile, dark shirt and leather forge apron.
+- Col 4: Kind Village Innkeeper woman with braided auburn-red hair, warm welcoming smile, golden-orange dress and cream apron.
+
+Row 2 (4 portraits, left to right):
+- Col 1: Friendly young blonde Villager with bright eyes, warm smile, sky-blue medieval tunic.
+- Col 2: Cheerful brown-haired Farmer Villager man with tousled hair, olive-green vest over cream shirt.
+- Col 3: Steadfast medieval Village Guard wearing polished steel helmet with blue plume, determined friendly eyes, blue-gold tabard.
+- Col 4: Calm Forest Ranger Scout wearing dark emerald hooded cloak, watchful hazel eyes, tan tunic collar.
+
+Crisp pixel art, consistent portrait framing and warm lighting across all 8 portraits. Size 1536x1024 landscape.

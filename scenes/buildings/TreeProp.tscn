@@ -1,10 +1,10 @@
 [gd_scene load_steps=4 format=3]
 
 [ext_resource type="Script" path="res://scripts/systems/building_prop.gd" id="1_bprop"]
-[ext_resource type="Texture2D" path="res://assets/sprites/prop_tree_oak.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://assets/forge_assets/buildings/oak_tree_1x.png" id="2_tex"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tree"]
-size = Vector2(14, 10)
+size = Vector2(18, 12)
 
 [node name="TreeProp" type="StaticBody2D"]
 y_sort_enabled = true
@@ -14,9 +14,9 @@ script = ExtResource("1_bprop")
 building_texture = ExtResource("2_tex")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(0, -24)
+position = Vector2(0, -44)
 texture = ExtResource("2_tex")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(0, -4)
+position = Vector2(0, -6)
 shape = SubResource("RectangleShape2D_tree")

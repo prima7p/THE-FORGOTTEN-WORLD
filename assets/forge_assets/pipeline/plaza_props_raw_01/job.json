@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "provider": "google",
+  "kind": "image",
+  "route": "antigravity-cli",
+  "requestedModel": "agy-image_gen",
+  "options": {
+    "tool": "image_gen"
+  },
+  "promptSha256": "ccbd72068e8cf249776a4d92b2d2806f1515ddb03e78a32829287475c25ee0f3",
+  "fingerprint": "63d9ff3b2265c800ce3560d975960f7959fa86697b2e4d880bf6ed5cf120961d",
+  "estimate": {
+    "usd": 0.0,
+    "currency": "USD",
+    "pricesVersion": "2026-12-27",
+    "items": [],
+    "basis": "subscription quota call: no per-call USD price; counted by call caps"
+  },
+  "consent": {
+    "provider": "google",
+    "model": "agy-image_gen",
+    "calls": 1,
+    "estimateUsd": 0.0,
+    "route": "antigravity-cli",
+    "quota": true,
+    "account": "the user's own Antigravity sign-in",
+    "note": "uses the subscription quota of that sign-in, never API credit"
+  },
+  "artSource": "host_image",
+  "execution": "execute",
+  "status": "done",
+  "receipt": {
+    "startedAt": "2026-12-30T11:04:12.315Z",
+    "submittedAt": "2026-12-30T11:04:12.327Z",
+    "completedAt": "2026-12-30T11:05:12.778Z",
+    "wallMs": 60463,
+    "providerMs": 60175,
+    "attempt": 1,
+    "purpose": "route_media image",
+    "toolVersion": "cli_media/1.1.3",
+    "outcomeCode": "ok"
+  },
+  "ledger": {
+    "projectDir": "../../../..",
+    "reservationId": "31f6aa4ae0c146d1b4c8cd21055ace9d",
+    "status": "done"
+  },
+  "cliRun": {
+    "tool": "agy",
+    "runId": "7ac37796af234b5d9d4a390b7e80cba5",
+    "cwd": "assets/forge_assets/pipeline/.plaza_props_raw_01.forge-cli-7ac37796af23-cdec2eb4",
+    "startedAt": "2026-12-30T11:04:12.315Z",
+    "version": "1.6.6",
+    "versionText": "1.6.6",
+    "recipe": "agy-stream-image/1",
+    "home": "AGY_HOME",
+    "verifiedBefore": false,
+    "conversationId": "a3c47fe8-5264-4ff4-82f7-a2dedbcc3c9e",
+    "conversations": [
+      "6a90a02f-1f97-40ba-969b-f2ddab914530"
+    ],
+    "sourceRel": "brain/a3c47fe8-5264-4ff4-82f7-a2dedbcc3c9e/plaza_props_sheet_01_1798628688693.jpg"
+  },
+  "adoption": {
+    "method": "native-run-folder",
+    "source": "AGY_HOME/brain/a3c47fe8-5264-4ff4-82f7-a2dedbcc3c9e/plaza_props_sheet_01_1798628688693.jpg",
+    "sourceSha256": "08070b2031a015d938966dc18b90a56c2768254a68ff2e2cc281e61ae2857241",
+    "sourceMtime": "2026-12-30T11:04:48Z",
+    "freshAfter": "2026-12-30T11:04:12.333Z",
+    "checks": [
+      "inside AGY_HOME/brain/<conversation>/ or the run folder",
+      "no symlink or junction",
+      "regular file of a sane size",
+      "newer than the run",
+      "magic bytes",
+      "decodes",
+      "named in the agent's answer, else the newest image of the run",
+      "not a reference image",
+      "PNG (converted when agy saved another format)",
+      "exclusive copy with matching sha256"
+    ],
+    "finalAnswerNamesFile": false,
+    "locatedBy": "run-conversation",
+    "converted": {
+      "from": "JPEG",
+      "to": "PNG",
+      "sourceBytes": 678775,
+      "sourceSize": [
+        1248,
+        832
+      ]
+    }
+  },
+  "artifact": {
+    "path": "generated.png",
+    "sha256": "9c8daff0a814fb672350241570ef4342bf40dd23005343f30ceb647df050e80c",
+    "bytes": 1252413,
+    "format": "PNG",
+    "size": [
+      1248,
+      832
+    ]
+  }
+}

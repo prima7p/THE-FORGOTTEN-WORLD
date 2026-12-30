@@ -9,26 +9,39 @@ Repository: https://github.com/prima7p/THE-FORGOTTEN-WORLD.git
 ### Main Menu
 ![Main Menu - MYSTIC ISLAND: Ancient Village](docs/screenshots/main_menu.jpg)
 
-### Gameplay — Ancient Village
-![Gameplay - Ancient Village Central Plaza](docs/screenshots/gameplay_ancient_village.png)
+### Gameplay — Alun-Alun & Pasar Tradisional (Agent Sprite Forge 1x Pixel Art)
+![Gameplay - Ancient Village Central Plaza & Market](docs/screenshots/gameplay_ancient_village_forge.png)
+
+### Deretan Bangunan Desa — Cottage, Ironforge Blacksmith & Moonlight Hearth Inn
+![Ancient Village Buildings Row](docs/screenshots/ancient_village_buildings.png)
+
+### Hutan Kuno — Jembatan Sungai & Monolit Rune
+![Ancient Forest Bridge & Rune Monolith](docs/screenshots/ancient_forest_monolith.png)
+
+### Sistem Dialog Interaktif & Potret NPC
+![NPC Dialogue with Elder Aldric](docs/screenshots/npc_dialogue_forge.png)
+
+### Interior — Moonlight Hearth Inn
+![Moonlight Hearth Inn Interior](docs/screenshots/inn_interior_forge.png)
 
 ## Fitur Utama
 - **Main Menu Beranimasi**: Latar ilustrasi senja fantasi (`1280 x 720`) dengan bintang berkedip, kunang-kunang emas & spora mistik *cyan*, dan efek *slow zoom*.
-- **Dunia Ancient Village (`TileMapLayer`)**:
-  - Alun-alun batu *cobblestone* dengan sumur kuno dan papan pengumuman quest.
-  - Rumah penduduk medieval, penginapan **Moonlight Hearth Inn** (interior), dan toko senjata **Ironforge Smithy** (interior).
-  - Pasar tradisional, taman bunga, sungai berkilau dengan 2 jembatan kayu, lampu jalan & obor menyala.
-  - Area timur **Ancient Forest** dengan **Monolit Rune Kuno** dan pohon mistik bergoyang tertiup angin.
-  - Atmosfer *twilight* hangat dengan kunang-kunang dan kelopak bunga melayang.
-- **Sistem NPC Interaktif (`[E]`)**:
+- **Dunia Ancient Village (`TileMapLayer` + Agent Sprite Forge 1x Pixel Art)**:
+  - Alun-alun batu *cobblestone* dengan air mancur animasi 3-frame, sumur kuno, dan papan pengumuman quest.
+  - Rumah penduduk medieval (terakota & atap lumut), penginapan **Moonlight Hearth Inn** (interior), dan toko senjata **Ironforge Smithy** (interior).
+  - Pasar tradisional (kios makanan & kios ramuan), taman bunga organik, gerbang masuk desa selatan, sungai animasi 3-frame dengan jembatan kayu, lampu jalan & obor api animasi.
+  - Area timur **Ancient Forest** dengan **Monolit Rune Kuno** dan pohon roh bercahaya yang bergoyang tertiup angin.
+  - **Siklus Siang/Malam (`[T]`) & Cuaca Dinamis (`[R]`)**: Pencahayaan `PointLight2D` pada 33 titik lampu/obor/monolit, efek hujan rintik, angin, kelopak bunga, dan kunang-kunang.
+- **Sistem NPC Interaktif (`[E]`) dengan Potret Dialog Pixel Art**:
   - **Elder Aldric** (pemberi & penerima misi utama)
   - **Merchant Bram** (toko ramuan, roti, & misi pasar)
   - **Blacksmith Gorin** (toko senjata, perisai, & sepatu)
   - **Innkeeper Mira** (istirahat pulihkan HP penuh & simpan progress)
+  - **Village Guards** (Guard Roland di Gerbang Selatan & Guard Marcus di Jembatan Timur)
   - **Villagers** (Lyra, Toma, & Forest Scout Kael)
-- **UI Kayu Hangat RPG**: Health Bar, Gold, ATK/DEF, Pelacak Quest, Indikator `[E]`, Inventory, Quest List, Dialogue Box, Shop Interface, dan Pause Menu.
+- **UI Kayu Hangat RPG**: Health Bar, Gold, ATK/DEF, Indikator Waktu & Cuaca, Pelacak Quest, Indikator `[E]`, Inventory, Quest List, Dialogue Box, Shop Interface, dan Pause Menu.
 - **Save / Load JSON**: Menyimpan posisi pemain, status interior, HP, Gold, item, perlengkapan terpasang, objek yang sudah diambil, dan progres kelima quest ke `user://ancient_village_save.json`.
-- **Aset Agent Sprite Forge**: Folder terpisah `res://assets/forge_assets/` berisi *sprite sheet* transparan hasil proses *chroma-key* (`player_forge_sheet.png` dan `npcs_forge_sheet.png`).
+- **Aset Agent Sprite Forge**: Folder terpisah `res://assets/forge_assets/` berisi aset true-1x hasil pipeline resmi (`master_still.py`, `pixel_look.py`, `route_media.py`, `snap_prop_sheet.py`, `extract_prop_pack.py`) untuk karakter Hero, 8 NPC + potret dialog, bangunan desa, pohon, landmark alun-alun, prop jalan/interior, dan tileset desa baru.
 
 ## Cara Menjalankan Project
 - **Langsung main dari PowerShell**:
@@ -44,7 +57,12 @@ Repository: https://github.com/prima7p/THE-FORGOTTEN-WORLD.git
 | Tombol | Fungsi |
 | :--- | :--- |
 | **W / A / S / D** atau **Panah** | Berjalan 4 arah |
-| **E** | Bicara NPC, ambil item, masuk/keluar bangunan, periksa papan quest, sumur, & monolit |
+| **Shift** (tahan) | Berlari cepat (*sprint*) dengan efek debu |
+| **Space** | Serangan tebasan pedang (*attack*) |
+| **E** | Bicara NPC, ambil item, masuk/keluar bangunan, periksa papan quest, air mancur, sumur, & monolit |
+| **T** | Ganti Siklus Waktu (Pagi/Siang → Senja → Malam) |
+| **R** | Ganti Cuaca (Cerah → Berangin → Hujan Ringan) |
+| **H** | Uji animasi *hurt* / terima damage |
 | **I** / **Tab** | Buka / tutup Inventory & pasang perlengkapan |
 | **Q** / **J** | Buka / tutup Quest List (Jurnal 5 Misi) |
 | **ESC** | Buka / tutup Pause Menu (Save / Load JSON) |
@@ -61,9 +79,9 @@ Repository: https://github.com/prima7p/THE-FORGOTTEN-WORLD.git
 res://
 ├── scenes/
 │   ├── world/       # AncientVillage.tscn
-│   ├── player/      # Player.tscn (CharacterBody2D + Camera2D zoom 3.2)
-│   ├── npc/         # VillageElder, Merchant, Blacksmith, Innkeeper, Villager
-│   ├── buildings/   # Houses, Inn, Blacksmith, MarketStall, Well, QuestBoard, Trees, Lamps, Monolith
+│   ├── player/      # Player.tscn (CharacterBody2D + AnimatedSprite2D + Camera2D zoom 2.0)
+│   ├── npc/         # VillageElder, Merchant, Blacksmith, Innkeeper, Villager, VillageGuard
+│   ├── buildings/   # Houses, Inn, Blacksmith, MarketStall, Fountain, Well, Entrance, QuestBoard, Trees, Lamps, Monolith
 │   └── ui/          # MainMenu, GameUI, DialoguePanel, InventoryPanel, QuestPanel, ShopPanel, PausePanel
 ├── scripts/
 │   ├── player/      # player_controller.gd

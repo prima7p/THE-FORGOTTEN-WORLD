@@ -1,0 +1,50 @@
+{
+ "schema": "generate2dsprite.pixel_look_request.v1",
+ "tool": "pixel_look",
+ "kind": "redraw",
+ "key": "green",
+ "cell": 14,
+ "canvas": [
+  1536,
+  1024
+ ],
+ "masterAt": [
+  2,
+  34
+ ],
+ "master": {
+  "file": "master.png",
+  "sha256": "c11000484238bd0cbb0d51712484d1afc41521f38cecf5f454f4353673ab7b9c",
+  "size": [
+   20,
+   35
+  ]
+ },
+ "references": [
+  "reference.png",
+  "design.png"
+ ],
+ "size": "1536x1024",
+ "next": "route_media.py image --prompt-file prompt.txt --reference reference.png --reference design.png --size 1536x1024 --out-dir <take>; then pixel_look.py redraw --image <take>/generated.png --request <this folder>",
+ "subject": "young fantasy island adventurer in teal tunic, crimson scarf, chestnut hair, leather belt and boots (young chibi top-down RPG island adventurer with windswept chestnut brown hair, teal explorer tunic, red scarf, brown leather belt with gold buckle and pouch, brown cuffed leather boots)",
+ "sameHeight": true,
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   20,
+   35
+  ],
+  "colours": 16,
+  "targetHeight": 36,
+  "heightAsked": 36,
+  "heightMade": 35,
+  "lowered": []
+ },
+ "line": "#1e2231",
+ "design": {
+  "path": "assets\\forge_assets\\pipeline\\hero_master",
+  "sha256": "ef4c07715271625b93aa6f4d5e62dff053f3a0c62863d0d9e97b96c6e828cfbb"
+ },
+ "outline": "rule"
+}

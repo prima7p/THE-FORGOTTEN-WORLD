@@ -1,0 +1,165 @@
+{
+  "schema": "forge-crop-boxes/v1",
+  "items": [
+    {
+      "id": "down-0",
+      "box": [
+        3,
+        3,
+        6,
+        10
+      ],
+      "display_name": "down_0"
+    },
+    {
+      "id": "down-1",
+      "box": [
+        8,
+        3,
+        11,
+        9
+      ],
+      "display_name": "down_1"
+    },
+    {
+      "id": "down-2",
+      "box": [
+        13,
+        3,
+        16,
+        10
+      ],
+      "display_name": "down_2"
+    },
+    {
+      "id": "down-3",
+      "box": [
+        18,
+        3,
+        21,
+        10
+      ],
+      "display_name": "down_3"
+    },
+    {
+      "id": "up-0",
+      "box": [
+        23,
+        3,
+        26,
+        28
+      ],
+      "display_name": "up_0"
+    },
+    {
+      "id": "up-1",
+      "box": [
+        28,
+        3,
+        31,
+        9
+      ],
+      "display_name": "up_1"
+    },
+    {
+      "id": "up-2",
+      "box": [
+        33,
+        3,
+        36,
+        9
+      ],
+      "display_name": "up_2"
+    },
+    {
+      "id": "up-3",
+      "box": [
+        38,
+        3,
+        44,
+        9
+      ],
+      "display_name": "up_3"
+    },
+    {
+      "id": "left-0",
+      "box": [
+        46,
+        3,
+        58,
+        20
+      ],
+      "display_name": "left_0"
+    },
+    {
+      "id": "left-1",
+      "box": [
+        60,
+        3,
+        63,
+        8
+      ],
+      "display_name": "left_1"
+    },
+    {
+      "id": "left-2",
+      "box": [
+        65,
+        3,
+        76,
+        20
+      ],
+      "display_name": "left_2"
+    },
+    {
+      "id": "left-3",
+      "box": [
+        78,
+        3,
+        81,
+        7
+      ],
+      "display_name": "left_3"
+    },
+    {
+      "id": "right-0",
+      "box": [
+        83,
+        3,
+        95,
+        19
+      ],
+      "display_name": "right_0"
+    },
+    {
+      "id": "right-1",
+      "box": [
+        97,
+        3,
+        100,
+        8
+      ],
+      "display_name": "right_1"
+    },
+    {
+      "id": "right-2",
+      "box": [
+        102,
+        3,
+        107,
+        18
+      ],
+      "display_name": "right_2"
+    },
+    {
+      "id": "right-3",
+      "box": [
+        109,
+        3,
+        112,
+        8
+      ],
+      "display_name": "right_3"
+    }
+  ]
+}

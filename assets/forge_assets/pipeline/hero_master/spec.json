@@ -1,0 +1,22 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "mystic_hero",
+  "subject": "young fantasy island adventurer in teal tunic, crimson scarf, chestnut hair, leather belt and boots",
+  "identity": "young chibi top-down RPG island adventurer with windswept chestnut brown hair, teal explorer tunic, red scarf, brown leather belt with gold buckle and pouch, brown cuffed leather boots",
+  "pose": null,
+  "recap": "young fantasy island adventurer in teal tunic, crimson scarf, chestnut hair, leather belt and boots (young chibi top-down RPG island adventurer with windswept chestnut brown hair, teal explorer tunic, red scarf, brown leather belt with gold buckle and pouch, brown cuffed leather boots)",
+  "facing": "front",
+  "facing_parts": null,
+  "view": null,
+  "class": "hero",
+  "finish": "pixel",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": null,
+  "style_ref": null,
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

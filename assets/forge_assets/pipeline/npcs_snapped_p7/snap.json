@@ -1,0 +1,473 @@
+{
+  "schema": "generate2dmap.prop_snap.v1",
+  "tool": {
+    "name": "snap_prop_sheet",
+    "version": "1.1.3"
+  },
+  "source": {
+    "path": "../../npcs/npcs_forge_sheet.png",
+    "sha256": "b8dd3452831d4072416dd1487c60ede99d278e0791f19de9c488a26e567aa0cf",
+    "bytes": 1012091,
+    "size": [
+      1344,
+      756
+    ]
+  },
+  "grid": {
+    "rows": 1,
+    "cols": 5,
+    "rounding": "nearest"
+  },
+  "inset": 6,
+  "colors": 48,
+  "key": "magenta",
+  "period": 7.0,
+  "period_for": {},
+  "items": [
+    {
+      "label": "elder",
+      "display_name": "elder",
+      "cell": 0,
+      "cell_box": [
+        0,
+        0,
+        269,
+        756
+      ],
+      "read_box": [
+        6,
+        6,
+        263,
+        750
+      ],
+      "period_given": 7.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        28,
+        45
+      ],
+      "colours": 44,
+      "edge_touch": true,
+      "block_px": [
+        7.01,
+        7.005
+      ],
+      "period": [
+        7.01,
+        7.005
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.8316,
+      "fixes": {
+        "key_tinted": 7,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "elder.png",
+        "sha256": "690b14a4fa8c567cc3703226ac0ca33dc1c2eb217c238c730e476f43266a5f06",
+        "bytes": 1881
+      },
+      "sheet_box": [
+        3,
+        3,
+        33,
+        50
+      ]
+    },
+    {
+      "label": "merchant",
+      "display_name": "merchant",
+      "cell": 1,
+      "cell_box": [
+        269,
+        0,
+        538,
+        756
+      ],
+      "read_box": [
+        275,
+        6,
+        532,
+        750
+      ],
+      "period_given": 7.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        24,
+        48
+      ],
+      "colours": 44,
+      "edge_touch": false,
+      "block_px": [
+        6.94,
+        6.975
+      ],
+      "period": [
+        6.94,
+        6.975
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.8254,
+      "fixes": {
+        "key_tinted": 5,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "merchant.png",
+        "sha256": "0284255b93af4c5759747819e430536a7e3852fc5f13234c0e37f57e37cd3d54",
+        "bytes": 1800
+      },
+      "sheet_box": [
+        35,
+        3,
+        61,
+        53
+      ]
+    },
+    {
+      "label": "blacksmith",
+      "display_name": "blacksmith",
+      "cell": 2,
+      "cell_box": [
+        538,
+        0,
+        806,
+        756
+      ],
+      "read_box": [
+        544,
+        6,
+        800,
+        750
+      ],
+      "period_given": 7.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        30,
+        48
+      ],
+      "colours": 39,
+      "edge_touch": false,
+      "block_px": [
+        6.96,
+        7.045
+      ],
+      "period": [
+        6.96,
+        7.045
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.8876,
+      "fixes": {
+        "key_tinted": 0,
+        "islands": 0,
+        "holes": 2
+      },
+      "image": {
+        "path": "blacksmith.png",
+        "sha256": "9c506a47cd56052fbbf50f188fd0631737ecfe4d0cd67550833d30330a64b6a2",
+        "bytes": 1943
+      },
+      "sheet_box": [
+        63,
+        3,
+        95,
+        53
+      ]
+    },
+    {
+      "label": "innkeeper",
+      "display_name": "innkeeper",
+      "cell": 3,
+      "cell_box": [
+        806,
+        0,
+        1075,
+        756
+      ],
+      "read_box": [
+        812,
+        6,
+        1069,
+        750
+      ],
+      "period_given": 7.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        21,
+        45
+      ],
+      "colours": 36,
+      "edge_touch": false,
+      "block_px": [
+        7.05,
+        7.205
+      ],
+      "period": [
+        7.05,
+        7.205
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.8524,
+      "fixes": {
+        "key_tinted": 1,
+        "islands": 0,
+        "holes": 0
+      },
+      "image": {
+        "path": "innkeeper.png",
+        "sha256": "330d4b8718ff71d7a5150cb24f6a3d3f1c8746882560dc9e6d272db8cce35f4d",
+        "bytes": 1521
+      },
+      "sheet_box": [
+        97,
+        3,
+        120,
+        50
+      ]
+    },
+    {
+      "label": "villager",
+      "display_name": "villager",
+      "cell": 4,
+      "cell_box": [
+        1075,
+        0,
+        1344,
+        756
+      ],
+      "read_box": [
+        1081,
+        6,
+        1338,
+        750
+      ],
+      "period_given": 7.0,
+      "status": "accepted",
+      "key": [
+        255,
+        0,
+        255
+      ],
+      "size": [
+        20,
+        45
+      ],
+      "colours": 46,
+      "edge_touch": false,
+      "block_px": [
+        7.055,
+        7.0
+      ],
+      "period": [
+        7.055,
+        7.0
+      ],
+      "finder": "given",
+      "method": "lattice",
+      "purity": 0.816,
+      "fixes": {
+        "key_tinted": 4,
+        "islands": 0,
+        "holes": 1
+      },
+      "image": {
+        "path": "villager.png",
+        "sha256": "c6e85d8fd102d597b7fda758cfb73e42218d59eadee9c14192ba3d256bf6c714",
+        "bytes": 1516
+      },
+      "sheet_box": [
+        122,
+        3,
+        144,
+        50
+      ]
+    }
+  ],
+  "sheet": {
+    "path": "sheet.png",
+    "sha256": "499bd374c90fa6f22ed86f8ff5daf1e87c58b7e996401ca5ed46ca8be42f1e57",
+    "bytes": 8827
+  },
+  "boxes": {
+    "path": "boxes.json",
+    "sha256": "050cf5d88fe5dfb404900c58e23b2db362f6ab8cbb824540a01600e117b6ee0a",
+    "bytes": 587
+  },
+  "contact": {
+    "path": "contact-x4.png",
+    "sha256": "ca7e95e921274ec832e2ab8a888235f63c17d028814c7b75998312176f636a91",
+    "bytes": 17976
+  },
+  "engine": {
+    "sampling": "nearest",
+    "pixelArt": true,
+    "note": "draw the props with nearest sampling at whole-number zoom; make the prop pack with extract_prop_pack.py --input sheet.png --boxes-file boxes.json --component-mode all --min-component-area 1 --component-padding 0"
+  },
+  "warnings": [
+    "the sheet has transparent pixels; they are read over the key colour",
+    "edge_touch: elder"
+  ],
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "snap_prop_sheet v1 (shared forge_pixelgrid): the sheet cut into rounded grid cells, each read inside an inset on the flat key colour; snap_picture (the cell's block size from the FFT of its edge profiles and a comb, or the finest strong autocorrelation period, or a given period; every block one colour; OKLab closest-pair merging down to --colors); drop_key_tinted, remove_islands (smaller than 3 px) and fill_single_holes; cropped to the prop's pixels; nearest previews only for review",
+    "notProven": [
+      "That each prop reads as the object asked for at game size: look at contact-x4.png.",
+      "That a prop has the size planned for it: its size is the number of blocks the model drew, not a number the prompt asked for; put the props beside the hero (pixel_look.py lineup) before they are placed.",
+      "That a cell holds one prop and nothing of its neighbours: a prop cut by the cell edge or a neighbour's part inside the cell is only flagged by edge_touch.",
+      "That a prop keeps the proportions of its picture: one pixel a block, so blocks that are not square give a flatter or narrower prop (block_shape)."
+    ],
+    "checks": [
+      {
+        "id": "snapped",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "failing": [],
+        "note": "every labelled cell that holds a figure was read on a grid"
+      },
+      {
+        "id": "empty_cells",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "failing": [],
+        "note": "labelled cells with no figure on the key colour: skip them with -"
+      },
+      {
+        "id": "edge_touch",
+        "status": "warn",
+        "value": 1,
+        "threshold": 0,
+        "failing": [
+          "elder"
+        ],
+        "note": "a figure touches the edge of its read area: it may be cut off, or a neighbour reaches into the cell; regenerate with more margin"
+      },
+      {
+        "id": "block_size",
+        "status": "pass",
+        "value": {
+          "elder": 0.0,
+          "merchant": 0.01,
+          "blacksmith": 0.007,
+          "innkeeper": 0.029,
+          "villager": 0.006
+        },
+        "threshold": 0.15,
+        "failing": [],
+        "median": [
+          7.01,
+          7.005
+        ],
+        "note": "props drawn in one picture share one block size: a prop whose block width or height is more than this share off the sheet's median was most likely read on another grid; look at it and give --period-for LABEL=PX (needs three props or more)"
+      },
+      {
+        "id": "finder",
+        "status": "skipped",
+        "value": [],
+        "threshold": null,
+        "note": "props whose grid came from the autocorrelation (the FFT found no clear peak): look at these first"
+      },
+      {
+        "id": "purity",
+        "status": "skipped",
+        "value": {
+          "elder": 0.8316,
+          "merchant": 0.8254,
+          "blacksmith": 0.8876,
+          "innkeeper": 0.8524,
+          "villager": 0.816
+        },
+        "threshold": null,
+        "note": "the share of a block's pixels that have the block's colour; a low one is a hint, not a verdict"
+      },
+      {
+        "id": "block_shape",
+        "status": "skipped",
+        "value": {},
+        "threshold": 0.04,
+        "note": "width / height of the blocks, where they are not square: one pixel a block, so the prop is that much flatter (above 1) or narrower (below 1) than its picture"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../npcs/npcs_forge_sheet.png",
+        "sha256": "b8dd3452831d4072416dd1487c60ede99d278e0791f19de9c488a26e567aa0cf",
+        "bytes": 1012091
+      }
+    ],
+    "outputs": [
+      {
+        "path": "elder.png",
+        "sha256": "690b14a4fa8c567cc3703226ac0ca33dc1c2eb217c238c730e476f43266a5f06",
+        "bytes": 1881
+      },
+      {
+        "path": "merchant.png",
+        "sha256": "0284255b93af4c5759747819e430536a7e3852fc5f13234c0e37f57e37cd3d54",
+        "bytes": 1800
+      },
+      {
+        "path": "blacksmith.png",
+        "sha256": "9c506a47cd56052fbbf50f188fd0631737ecfe4d0cd67550833d30330a64b6a2",
+        "bytes": 1943
+      },
+      {
+        "path": "innkeeper.png",
+        "sha256": "330d4b8718ff71d7a5150cb24f6a3d3f1c8746882560dc9e6d272db8cce35f4d",
+        "bytes": 1521
+      },
+      {
+        "path": "villager.png",
+        "sha256": "c6e85d8fd102d597b7fda758cfb73e42218d59eadee9c14192ba3d256bf6c714",
+        "bytes": 1516
+      },
+      {
+        "path": "sheet.png",
+        "sha256": "499bd374c90fa6f22ed86f8ff5daf1e87c58b7e996401ca5ed46ca8be42f1e57",
+        "bytes": 8827
+      },
+      {
+        "path": "boxes.json",
+        "sha256": "050cf5d88fe5dfb404900c58e23b2db362f6ab8cbb824540a01600e117b6ee0a",
+        "bytes": 587
+      },
+      {
+        "path": "contact-x4.png",
+        "sha256": "ca7e95e921274ec832e2ab8a888235f63c17d028814c7b75998312176f636a91",
+        "bytes": 17976
+      }
+    ],
+    "tool": {
+      "name": "snap_prop_sheet",
+      "version": "1.1.3"
+    }
+  }
+}
