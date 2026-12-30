@@ -1,4 +1,4 @@
-# MYSTIC ISLAND: THE FORGOTTEN WORLD — Ancient Village
+# MYSTIC ISLAND: THE FORGOTTEN WORLD  Ancient Village
 
 Game **2D Pixel Art Top-Down Adventure RPG** area **Ancient Village**, dibangun menggunakan **Godot Engine 4.4** dan **GDScript** untuk **Windows PC 64-bit** (`1280 x 720`, renderer ringan `GL Compatibility`).
 
@@ -9,7 +9,7 @@ Repository: https://github.com/prima7p/THE-FORGOTTEN-WORLD.git
 ### Main Menu
 ![Main Menu - MYSTIC ISLAND: Ancient Village](docs/screenshots/main_menu.jpg)
 
-### Gameplay — Ancient Village
+### Gameplay  Ancient Village
 ![Gameplay - Ancient Village Central Plaza](docs/screenshots/gameplay_ancient_village.png)
 
 ## Fitur Utama
