@@ -2,8 +2,6 @@
 
 Game **2D Pixel Art Top-Down Adventure RPG** area **Ancient Village**, dibangun menggunakan **Godot Engine 4.4** dan **GDScript** untuk **Windows PC 64-bit** (`1280 x 720`, renderer ringan `GL Compatibility`).
 
-Repository: https://github.com/prima7p/THE-FORGOTTEN-WORLD.git
-
 ## Cuplikan Layar (Screenshots)
 
 ### Main Menu
