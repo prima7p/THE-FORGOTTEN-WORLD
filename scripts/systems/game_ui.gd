@@ -64,9 +64,9 @@ func _ready() -> void:
 
 
 func _style_hud() -> void:
-	hud_stats_panel.add_theme_stylebox_override("panel", UIThemeHelper.make_panel_style(Color(0.08, 0.1, 0.15, 0.9), Color(0.86, 0.72, 0.36), 2, 10))
-	quest_tracker_panel.add_theme_stylebox_override("panel", UIThemeHelper.make_panel_style(Color(0.08, 0.1, 0.15, 0.88), Color(0.46, 0.74, 0.9), 2, 10))
-	interact_hud_panel.add_theme_stylebox_override("panel", UIThemeHelper.make_panel_style(Color(0.09, 0.11, 0.17, 0.94), Color(0.95, 0.8, 0.38), 2, 8))
+	hud_stats_panel.add_theme_stylebox_override("panel", UIThemeHelper.make_panel_style(Color(0.28, 0.19, 0.12, 0.94), Color(0.82, 0.62, 0.34), 2, 10))
+	quest_tracker_panel.add_theme_stylebox_override("panel", UIThemeHelper.make_panel_style(Color(0.26, 0.18, 0.11, 0.92), Color(0.76, 0.56, 0.30), 2, 10))
+	interact_hud_panel.add_theme_stylebox_override("panel", UIThemeHelper.make_panel_style(Color(0.32, 0.21, 0.13, 0.95), Color(0.95, 0.8, 0.42), 2, 8))
 
 	var bar_bg := StyleBoxFlat.new()
 	bar_bg.bg_color = Color(0.2, 0.08, 0.1, 0.95)

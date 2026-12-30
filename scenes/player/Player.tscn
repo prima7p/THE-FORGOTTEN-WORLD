@@ -43,7 +43,7 @@ position = Vector2(0, -2)
 shape = SubResource("RectangleShape2D_body")
 
 [node name="Camera2D" type="Camera2D" parent="."]
-zoom = Vector2(2.5, 2.5)
+zoom = Vector2(3.2, 3.2)
 position_smoothing_enabled = true
 position_smoothing_speed = 8.0
 
