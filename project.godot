@@ -1,0 +1,43 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="MYSTIC ISLAND: The Forgotten World - Ancient Village"
+config/description="2D Pixel Art Top-Down Adventure RPG - Ancient Village Area"
+run/main_scene="res://scenes/ui/MainMenu.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+config/icon="res://assets/sprites/game_icon.png"
+
+[autoload]
+
+AudioManager="*res://scripts/systems/audio_manager.gd"
+GameState="*res://scripts/systems/game_state.gd"
+InventoryManager="*res://scripts/inventory/inventory_manager.gd"
+QuestManager="*res://scripts/quest/quest_manager.gd"
+SaveManager="*res://scripts/systems/save_manager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/vsync/vsync_mode=1
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.08, 0.11, 0.09, 1)
+2d/snap/snap_2d_transforms_to_pixel=true
+2d/snap/snap_2d_vertices_to_pixel=true

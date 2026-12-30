@@ -1,0 +1,117 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/main_menu.gd" id="1_mm"]
+[ext_resource type="Texture2D" path="res://assets/sprites/main_menu_bg.png" id="2_bg"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mm")
+
+[node name="BackgroundArt" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="SoftOverlay" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.03, 0.05, 0.09, 0.24)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainCard" type="PanelContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(540, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer/MainCard"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SubtitleTop" type="Label" parent="CenterContainer/MainCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.9, 0.98, 1)
+theme_override_font_sizes/font_size = 14
+text = "2D PIXEL ART TOP-DOWN ADVENTURE RPG"
+horizontal_alignment = 1
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/MainCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.52, 1)
+theme_override_font_sizes/font_size = 30
+text = "MYSTIC ISLAND"
+horizontal_alignment = 1
+
+[node name="AreaSubtitle" type="Label" parent="CenterContainer/MainCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.94, 0.98, 1)
+theme_override_font_sizes/font_size = 18
+text = "THE FORGOTTEN WORLD — ANCIENT VILLAGE"
+horizontal_alignment = 1
+
+[node name="StatusLabel" type="Label" parent="CenterContainer/MainCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.85, 0.78, 1)
+theme_override_font_sizes/font_size = 13
+text = "Mulai petualangan baru di Ancient Village!"
+horizontal_alignment = 1
+
+[node name="BtnNewGame" type="Button" parent="CenterContainer/MainCard/VBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "MULAI PETUALANGAN BARU (NEW GAME)"
+
+[node name="BtnContinue" type="Button" parent="CenterContainer/MainCard/VBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "LANJUTKAN PERMAINAN (LOAD SAVE JSON)"
+
+[node name="BtnHelp" type="Button" parent="CenterContainer/MainCard/VBox"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "PANDUAN KONTROL & FITUR"
+
+[node name="HelpBox" type="PanelContainer" parent="CenterContainer/MainCard/VBox"]
+visible = false
+layout_mode = 2
+
+[node name="HelpLabel" type="Label" parent="CenterContainer/MainCard/VBox/HelpBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.92, 0.98, 1)
+theme_override_font_sizes/font_size = 13
+text = "• WASD / Tombol Panah : Jalan 4 Arah
+• Tombol [E] : Bicara NPC, Ambil Item, Masuk Bangunan, Papan Quest
+• Tombol [I] / [Tab] : Buka Inventory & Pasang Perlengkapan
+• Tombol [Q] / [J] : Buka Daftar 5 Misi (Quest List)
+• Tombol [ESC] : Pause Menu & Simpan/Muat Progress (JSON)"
+
+[node name="BtnQuit" type="Button" parent="CenterContainer/MainCard/VBox"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "KELUAR (QUIT)"

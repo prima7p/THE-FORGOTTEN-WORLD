@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/prop_rune_monolith.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/systems/world_interactable.gd" id="2_inter"]
+[ext_resource type="Texture2D" path="res://assets/sprites/light_glow.png" id="3_glow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mono"]
+size = Vector2(20, 12)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_inter"]
+radius = 26.0
+
+[node name="AncientMonolith" type="StaticBody2D"]
+y_sort_enabled = true
+collision_layer = 1
+collision_mask = 0
+
+[node name="Glow" type="Sprite2D" parent="."]
+modulate = Color(0.35, 0.95, 1, 0.45)
+position = Vector2(0, -22)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("3_glow")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -21)
+texture = ExtResource("1_tex")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_mono")
+
+[node name="InteractArea" type="Area2D" parent="."]
+position = Vector2(0, -4)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("2_inter")
+kind = "monolith"
+prompt_label_text = "[E] Periksa Monolit Rune Kuno"
+title_text = "Monolit Rune Ancient Forest"
+message_text = "Ukiran rune biru berpendar terang ketika kamu menyentuhnya: 'Di balik kabut Pulau Terlupakan, Desa Kuno menjaga segel pertama cahaya.' Penemuan penting ini harus dilaporkan kepada Village Elder Aldric!"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea"]
+shape = SubResource("CircleShape2D_inter")

@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/world_interactable.gd" id="1_inter"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_exit"]
+size = Vector2(28, 18)
+
+[node name="DoorPortal" type="Area2D"]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_inter")
+kind = "door"
+prompt_label_text = "[E] Keluar ke Ancient Village"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_exit")

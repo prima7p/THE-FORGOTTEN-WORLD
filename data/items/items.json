@@ -1,0 +1,123 @@
+{
+  "items": {
+    "elder_amulet": {
+      "id": "elder_amulet",
+      "name": "Elder's Mystic Amulet",
+      "type": "quest",
+      "icon": "res://assets/sprites/item_elder_amulet.png",
+      "price": 0,
+      "shop": "",
+      "description": "Jimat kuno milik Village Elder Aldric dengan permata rune biru yang berpendar lembut."
+    },
+    "supply_parcel": {
+      "id": "supply_parcel",
+      "name": "Merchant's Supply Parcel",
+      "type": "quest",
+      "icon": "res://assets/sprites/item_supply_parcel.png",
+      "price": 0,
+      "shop": "",
+      "description": "Paket barang dagangan milik Merchant Bram yang terjatuh di sekitar jalur desa."
+    },
+    "mystic_herb": {
+      "id": "mystic_herb",
+      "name": "Moonlit Forest Herb",
+      "type": "quest",
+      "icon": "res://assets/sprites/item_mystic_herb.png",
+      "price": 0,
+      "shop": "",
+      "description": "Tanaman herbal bercahaya perak-biru yang hanya tumbuh di dekat rune Ancient Forest."
+    },
+    "health_potion": {
+      "id": "health_potion",
+      "name": "Ruby Health Potion",
+      "type": "consumable",
+      "slot": "",
+      "heal": 45,
+      "icon": "res://assets/sprites/item_health_potion.png",
+      "price": 25,
+      "shop": "merchant",
+      "description": "Ramuan herbal merah segar dari pasar desa. Memulihkan +45 HP saat digunakan."
+    },
+    "village_bread": {
+      "id": "village_bread",
+      "name": "Warm Hearth Bread",
+      "type": "consumable",
+      "slot": "",
+      "heal": 20,
+      "icon": "res://assets/sprites/item_village_bread.png",
+      "price": 12,
+      "shop": "merchant",
+      "description": "Roti gandum hangat yang baru dipanggang. Memulihkan +20 HP."
+    },
+    "lantern_charm": {
+      "id": "lantern_charm",
+      "name": "Firefly Lantern Charm",
+      "type": "equipment",
+      "slot": "charm",
+      "bonus_max_hp": 20,
+      "attack": 0,
+      "defense": 2,
+      "speed_bonus": 0,
+      "icon": "res://assets/sprites/item_lantern_charm.png",
+      "price": 50,
+      "shop": "merchant",
+      "description": "Lentera jimat kunang-kunang kuno (+20 Max HP, +2 DEF saat dipakai)."
+    },
+    "iron_sword": {
+      "id": "iron_sword",
+      "name": "Ironforge Broadsword",
+      "type": "equipment",
+      "slot": "weapon",
+      "bonus_max_hp": 0,
+      "attack": 12,
+      "defense": 0,
+      "speed_bonus": 0,
+      "icon": "res://assets/sprites/item_iron_sword.png",
+      "price": 60,
+      "shop": "blacksmith",
+      "description": "Pedang baja tempaan tangan Blacksmith Gorin yang seimbang dan tajam (+12 ATK)."
+    },
+    "mystic_blade": {
+      "id": "mystic_blade",
+      "name": "Ancient Rune Blade",
+      "type": "equipment",
+      "slot": "weapon",
+      "bonus_max_hp": 10,
+      "attack": 25,
+      "defense": 3,
+      "speed_bonus": 10,
+      "icon": "res://assets/sprites/item_mystic_blade.png",
+      "price": 140,
+      "shop": "blacksmith",
+      "description": "Pedang pusaka berukir rune Mystic Island (+25 ATK, +10 Max HP, +3 DEF)."
+    },
+    "leather_shield": {
+      "id": "leather_shield",
+      "name": "Oak & Iron Buckler",
+      "type": "equipment",
+      "slot": "armor",
+      "bonus_max_hp": 25,
+      "attack": 0,
+      "defense": 10,
+      "speed_bonus": 0,
+      "icon": "res://assets/sprites/item_leather_shield.png",
+      "price": 55,
+      "shop": "blacksmith",
+      "description": "Perisai kayu ek berlapis besi tempa (+10 DEF, +25 Max HP)."
+    },
+    "traveler_boots": {
+      "id": "traveler_boots",
+      "name": "Swift Traveler Boots",
+      "type": "equipment",
+      "slot": "boots",
+      "bonus_max_hp": 0,
+      "attack": 0,
+      "defense": 3,
+      "speed_bonus": 36,
+      "icon": "res://assets/sprites/item_traveler_boots.png",
+      "price": 65,
+      "shop": "blacksmith",
+      "description": "Sepatu petualang ringan untuk menjelajahi desa dan hutan (+36 Kecepatan Jalan, +3 DEF)."
+    }
+  }
+}

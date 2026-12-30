@@ -1,0 +1,89 @@
+{
+  "quests": [
+    {
+      "id": "quest_1_welcome",
+      "order": 1,
+      "title": "Welcome to Ancient Village",
+      "giver_id": "elder",
+      "turn_in_id": "elder",
+      "description": "Sambut kedatanganmu di Ancient Village! Periksa Papan Pengumuman Quest di alun-alun atau sapalah penduduk desa untuk mengenal lingkungan sekitar, lalu lapor kembali kepada Village Elder Aldric.",
+      "objective_type": "welcome_tour",
+      "target_id": "village_intro",
+      "required_count": 2,
+      "objective_text": "Periksa Papan Quest atau bicara dengan penduduk desa",
+      "turn_in_text": "Bicara kembali dengan Village Elder Aldric di dekat sumur",
+      "reward_gold": 40,
+      "reward_items": {
+        "village_bread": 2
+      }
+    },
+    {
+      "id": "quest_2_missing_item",
+      "order": 2,
+      "title": "Find the Missing Item",
+      "giver_id": "elder",
+      "turn_in_id": "elder",
+      "description": "Village Elder Aldric kehilangan Jimat Kuno (Elder's Mystic Amulet) saat berjalan di dekat taman bunga tepi sungai sebelah barat daya desa. Temukan jimat tersebut dan kembalikan kepadanya.",
+      "objective_type": "collect_item",
+      "target_id": "elder_amulet",
+      "required_count": 1,
+      "objective_text": "Temukan Elder's Mystic Amulet di taman tepi sungai",
+      "turn_in_text": "Serahkan Elder's Mystic Amulet kepada Village Elder Aldric",
+      "reward_gold": 60,
+      "reward_items": {
+        "health_potion": 2
+      }
+    },
+    {
+      "id": "quest_3_help_merchant",
+      "order": 3,
+      "title": "Help the Village Merchant",
+      "giver_id": "merchant",
+      "turn_in_id": "merchant",
+      "description": "Merchant Bram di Pasar Tradisional kehilangan 2 Paket Pasokan (Supply Parcel) di sekitar dermaga sungai dan jalur perumahan. Bantu ia mengumpulkan kedua paket tersebut.",
+      "objective_type": "collect_item",
+      "target_id": "supply_parcel",
+      "required_count": 2,
+      "objective_text": "Kumpulkan Merchant's Supply Parcel yang tercecer",
+      "turn_in_text": "Serahkan 2 Supply Parcel kepada Merchant Bram di Pasar",
+      "reward_gold": 75,
+      "reward_items": {
+        "lantern_charm": 1
+      }
+    },
+    {
+      "id": "quest_4_ancient_forest",
+      "order": 4,
+      "title": "Explore the Ancient Forest",
+      "giver_id": "elder",
+      "turn_in_id": "auto",
+      "description": "Seberangi jembatan kayu timur menuju Hutan Kuno (Ancient Forest). Periksa Monolit Rune Kuno yang misterius dan kumpulkan tanaman bercahaya Moonlit Forest Herb di dekatnya.",
+      "objective_type": "forest_expedition",
+      "target_id": "mystic_herb",
+      "required_count": 2,
+      "objective_text": "Periksa Monolit Rune Kuno & ambil Moonlit Forest Herb di Timur",
+      "turn_in_text": "Selesaikan penyelidikan di Ancient Forest",
+      "reward_gold": 80,
+      "reward_items": {
+        "health_potion": 1
+      }
+    },
+    {
+      "id": "quest_5_return_elder",
+      "order": 5,
+      "title": "Return to the Village Elder",
+      "giver_id": "elder",
+      "turn_in_id": "elder",
+      "description": "Kamu telah menemukan rahasia rune kuno dan Moonlit Forest Herb dari Ancient Forest! Kembalilah ke tengah desa dan laporkan penemuan penting ini kepada Village Elder Aldric.",
+      "objective_type": "report_elder",
+      "target_id": "mystic_herb",
+      "required_count": 1,
+      "objective_text": "Kembali ke alun-alun desa & lapor pada Village Elder Aldric",
+      "turn_in_text": "Laporkan hasil penjelajahan hutan pada Village Elder Aldric",
+      "reward_gold": 150,
+      "reward_items": {
+        "mystic_blade": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/inventory/inventory_ui.gd" id="1_inv"]
+
+[node name="InventoryPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_inv")
+
+[node name="Dimmer" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.45)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WindowPanel" type="PanelContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(760, 500)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer/WindowPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="HBoxContainer" parent="CenterContainer/WindowPanel/VBox"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="CenterContainer/WindowPanel/VBox/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.9, 0.52, 1)
+theme_override_font_sizes/font_size = 20
+text = "TAS INVENTORI & PERLENGKAPAN [I]"
+
+[node name="BtnClose" type="Button" parent="CenterContainer/WindowPanel/VBox/Header"]
+custom_minimum_size = Vector2(96, 34)
+layout_mode = 2
+text = "Tutup [ESC]"
+
+[node name="StatsSummary" type="Label" parent="CenterContainer/WindowPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.68, 0.92, 0.85, 1)
+theme_override_font_sizes/font_size = 14
+text = "HP: 85/100 | ATK: 6 | DEF: 2 | GOLD: 90"
+
+[node name="Scroll" type="ScrollContainer" parent="CenterContainer/WindowPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ItemsVBox" type="VBoxContainer" parent="CenterContainer/WindowPanel/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="FeedbackLabel" type="Label" parent="CenterContainer/WindowPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.86, 0.65, 1)
+theme_override_font_sizes/font_size = 13
+text = "Pilih item untuk menggunakan atau memasang perlengkapan."

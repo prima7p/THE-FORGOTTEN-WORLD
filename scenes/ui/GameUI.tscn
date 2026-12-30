@@ -1,0 +1,215 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/systems/game_ui.gd" id="1_gui"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_heart.png" id="2_heart"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui_coin.png" id="3_coin"]
+[ext_resource type="PackedScene" path="res://scenes/ui/DialoguePanel.tscn" id="4_dlg"]
+[ext_resource type="PackedScene" path="res://scenes/ui/InventoryPanel.tscn" id="5_inv"]
+[ext_resource type="PackedScene" path="res://scenes/ui/QuestPanel.tscn" id="6_qst"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ShopPanel.tscn" id="7_shp"]
+[ext_resource type="PackedScene" path="res://scenes/ui/PausePanel.tscn" id="8_pse"]
+
+[node name="GameUI" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_gui")
+
+[node name="HUDRoot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TopLeftPanel" type="PanelContainer" parent="HUDRoot"]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 14.0
+offset_right = 324.0
+offset_bottom = 112.0
+
+[node name="VBox" type="VBoxContainer" parent="HUDRoot/TopLeftPanel"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="HPRow" type="HBoxContainer" parent="HUDRoot/TopLeftPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HeartIcon" type="TextureRect" parent="HUDRoot/TopLeftPanel/VBox/HPRow"]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 2
+texture = ExtResource("2_heart")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HPBar" type="ProgressBar" parent="HUDRoot/TopLeftPanel/VBox/HPRow"]
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+size_flags_horizontal = 3
+value = 85.0
+show_percentage = false
+
+[node name="HPLabel" type="Label" parent="HUDRoot/TopLeftPanel/VBox/HPRow/HPBar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.98, 0.95, 1)
+theme_override_font_sizes/font_size = 13
+text = "HP 85 / 100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MetaRow" type="HBoxContainer" parent="HUDRoot/TopLeftPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="CoinIcon" type="TextureRect" parent="HUDRoot/TopLeftPanel/VBox/MetaRow"]
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 2
+texture = ExtResource("3_coin")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GoldLabel" type="Label" parent="HUDRoot/TopLeftPanel/VBox/MetaRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.9, 0.42, 1)
+theme_override_font_sizes/font_size = 13
+text = "90 Gold"
+
+[node name="StatsBadge" type="Label" parent="HUDRoot/TopLeftPanel/VBox/MetaRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.88, 0.98, 1)
+theme_override_font_sizes/font_size = 12
+text = "ATK 6 | DEF 2"
+
+[node name="AreaLabel" type="Label" parent="HUDRoot/TopLeftPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.66, 0.95, 0.8, 1)
+theme_override_font_sizes/font_size = 12
+text = "Ancient Village - Central Plaza"
+
+[node name="TopRightQuestTracker" type="PanelContainer" parent="HUDRoot"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -336.0
+offset_top = 14.0
+offset_right = -14.0
+offset_bottom = 142.0
+grow_horizontal = 0
+
+[node name="VBox" type="VBoxContainer" parent="HUDRoot/TopRightQuestTracker"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="TrackerHeader" type="Label" parent="HUDRoot/TopRightQuestTracker/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.48, 1)
+theme_override_font_sizes/font_size = 13
+text = "MISI AKTIF [Q untuk Jurnal]"
+
+[node name="TrackerBody" type="Label" parent="HUDRoot/TopRightQuestTracker/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.94, 0.98, 1)
+theme_override_font_sizes/font_size = 12
+text = "Bicara dengan Elder Aldric (!)"
+autowrap_mode = 3
+
+[node name="BottomInteractHint" type="PanelContainer" parent="HUDRoot"]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -160.0
+offset_top = -98.0
+offset_right = 160.0
+offset_bottom = -60.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="InteractLabel" type="Label" parent="HUDRoot/BottomInteractHint"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.94, 0.62, 1)
+theme_override_font_sizes/font_size = 14
+text = "[E] Interaksi"
+horizontal_alignment = 1
+
+[node name="QuickBar" type="HBoxContainer" parent="HUDRoot"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = -48.0
+offset_right = 460.0
+offset_bottom = -12.0
+grow_vertical = 0
+theme_override_constants/separation = 8
+
+[node name="BtnInventory" type="Button" parent="HUDRoot/QuickBar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Inventory [I]"
+
+[node name="BtnQuests" type="Button" parent="HUDRoot/QuickBar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Quests [Q]"
+
+[node name="BtnQuickSave" type="Button" parent="HUDRoot/QuickBar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Save JSON"
+
+[node name="BtnPause" type="Button" parent="HUDRoot/QuickBar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Pause [ESC]"
+
+[node name="ToastContainer" type="VBoxContainer" parent="HUDRoot"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -380.0
+offset_top = -220.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+alignment = 2
+theme_override_constants/separation = 6
+mouse_filter = 2
+
+[node name="TransitionFade" type="ColorRect" parent="HUDRoot"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.04, 0.05, 0.08, 1)
+
+[node name="DialoguePanel" parent="." instance=ExtResource("4_dlg")]
+
+[node name="InventoryPanel" parent="." instance=ExtResource("5_inv")]
+
+[node name="QuestPanel" parent="." instance=ExtResource("6_qst")]
+
+[node name="ShopPanel" parent="." instance=ExtResource("7_shp")]
+
+[node name="PausePanel" parent="." instance=ExtResource("8_pse")]
